@@ -1,0 +1,53 @@
+{
+  "id": "crol:20261120014",
+  "source": "crol",
+  "source_id": "20261120014",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261120014",
+  "title": "The Battery Conservancy, Inc. Amendment to License Agreement",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Parks and Recreation",
+  "agency_path": "City of New York > Parks and Recreation",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-11-30",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-11-30",
+  "solicitation_number": "M5-O",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Sole Source",
+  "set_aside": null,
+  "estimated_value": 0,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "The City of New York Department of Parks and Recreation (\u001aParks\u001a) has amended a concession agreement with The Battery Conservancy, Inc. (\u001aLicensee\u001a), of 90 Broad Street, Suite 1503, New York, NY, for the operation and maintenance of The Battery in Manhattan including the operation and maintenance of two (2) food service kiosks within the Bosque Gardens in the Battery, Manhattan. \n\nThe concession was amended through a Different Procedure (Sole Source) pursuant to Section 1-16 of the Concession Rules of the City of New York.\n\nUnder this Amendment, Licensee shall be entitled to 100% of the concession fees generated from the operation of the Bosque Kiosk concession to help offset Licensee\u001as costs in providing for the operation and maintenance of the Battery.\n\nThe agreement will continue to provide for one (1) ten (10)-year term with two (2) five (5)-year renewal options.",
+  "description_fetched_at": "2026-12-01T11:06:26.491Z",
+  "content_hash": "2f770818cb4f559edfd403930a13e9690ff64cf4df37f8efc05c15fca5f59dc1",
+  "first_seen_at": "2026-12-01T11:06:26.491Z",
+  "last_seen_at": "2026-12-01T11:06:26.491Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 3,
+    "matched": [
+      "bonus:software:license",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

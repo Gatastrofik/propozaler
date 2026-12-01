@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261123010",
+  "source": "crol",
+  "source_id": "20261123010",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261123010",
+  "title": "BPO Doors and related material",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Dept. of Social Svcs/Human Resources Administration",
+  "agency_path": "City of New York > Dept. of Social Svcs/Human Resources Administration",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-11-30",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-11-30",
+  "solicitation_number": "06927W0015001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": 50000,
+  "contacts": [
+    {
+      "name": "Thomas_HRA Tsang",
+      "email": "tsangtho@dss.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "This contract will be used for purchases of Doors and egress accessories, both for functional and decorative purposes. Properly operating doors are essential components of employee personal safety plans, enhance the office environment, and provide comfort & privacy of HRA clients during meetings with staff. Products purchased under this procurement are otherwise not available through existing DCAS requirement contracts. The period of service is 7/1/2026-6/30/2027.",
+  "description_fetched_at": "2026-12-01T11:06:26.491Z",
+  "content_hash": "deaa110b0e19a6993928a996ad6e49f1f433384e595ad9f3ee4d9dd848922349",
+  "first_seen_at": "2026-12-01T11:06:26.491Z",
+  "last_seen_at": "2026-12-01T11:06:26.491Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

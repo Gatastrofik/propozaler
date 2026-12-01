@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261120001",
+  "source": "crol",
+  "source_id": "20261120001",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261120001",
+  "title": "Legal Services",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Veterans' Services",
+  "agency_path": "City of New York > Veterans' Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-11-30",
+  "due_at": "2026-12-08T17:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-11-30",
+  "solicitation_number": null,
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Negotiated Acquisition",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Jon Ortiz",
+      "email": "jonortiz@veterans.nyc.gov",
+      "phone": "(646) 584-1606"
+    }
+  ],
+  "submit_to": "1 Centre Street, 17th Floor, New York, NY 10007-1602",
+  "attachments": [],
+  "description_text": "It is the intent of the Department of Veteran Services to enter into two legal contracts. The EPINs are 06327N0001002 and 06327N0001001. The SOW is to provide legal service free of cost to veterans in order to attempt to upgrade their discharge status. The procurement method we used was the Negotiated Acquisition method as we determined due to market research that this type of law was niche and there were not many law firms that work on this extensively or at all. We posted in CROL seeking expressions of interest from any vendor that felt capable of providing this service and we did not receive any expressions of interest. Per the PPB rules we reached out to the vendors that our market research showed could perform the work and after receiving all proposals from four vendors that expressed interest, two vendors were selected and they were Veteran Advocacy Project Inc and New York Legal Assistance Group Inc.The dollar amount for each contract will be $272,500.00.",
+  "description_fetched_at": "2026-12-01T11:06:26.491Z",
+  "content_hash": "8e9ffd5b1a24a37bf635c22a85eb106a6a029d4aecef6cf38386b56defcd1b4a",
+  "first_seen_at": "2026-12-01T11:06:26.491Z",
+  "last_seen_at": "2026-12-01T11:06:26.491Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

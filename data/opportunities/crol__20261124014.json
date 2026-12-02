@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261124014",
+  "source": "crol",
+  "source_id": "20261124014",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124014",
+  "title": "Request for Information (RFI) for Member Experience and Journey Measurement Platform",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "NYC Health + Hospitals",
+  "agency_path": "City of New York > NYC Health + Hospitals",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-01",
+  "due_at": "2026-12-18T15:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-01",
+  "solicitation_number": "M-RFI1007",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Request for Information",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Kathleen Nolan",
+      "email": "procurement@metroplus.org",
+      "phone": "(212) 908-8730"
+    }
+  ],
+  "submit_to": "50 Water Street, 7th Floor, New York, NY 10004",
+  "attachments": [],
+  "description_text": "The purpose of this RFI is to identify a suitable vendor to provide a member experience and journey measurement platform. This Request for Information (RFI) is for informational purposes only, and no contract will be awarded as a result of this RFI. A vendor\u001as response to the RFI will have no impact on the evaluation of responses to any subsequent Request for Proposals (RFP) released. Responses will be used solely for information and planning purposes.",
+  "description_fetched_at": "2026-12-02T11:07:05.227Z",
+  "content_hash": "0515536fe27853276601b5dd3ba98dcb859ebc373b932ae1de3332423dbdef70",
+  "first_seen_at": "2026-12-02T11:07:05.227Z",
+  "last_seen_at": "2026-12-02T11:07:05.227Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 3,
+    "matched": [
+      "bonus:software:platform",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261124027",
+  "source": "crol",
+  "source_id": "20261124027",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124027",
+  "title": "BERLA Certification Training",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Police Department",
+  "agency_path": "City of New York > Police Department",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-01",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-01",
+  "solicitation_number": "05626U0005001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Other",
+  "set_aside": null,
+  "estimated_value": 70000,
+  "contacts": [
+    {
+      "name": "Tiana Urey",
+      "email": "tiana.urey@nypd.org"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "BERLA training teaches investigators how to recover and analyze data from modern vehicles which operate like computers on wheels. It allows them to obtain key information such as trip history, GPS locations, connected devices, and system data. For detectives, this is valuable in case work because it provides reliable evidence to help build timelines, confirm or question statements, place individuals at specific locations, and track movement. Overall, it supports more accurate investigations and helps build stronger cases. The training will be conducted from November 30, 2026 to December 4, 2026 utilizing the Auto Crime Division Classroom.",
+  "description_fetched_at": "2026-12-02T11:07:05.227Z",
+  "content_hash": "1d8d17b3e22ac35b57bcafb79d794fb1920a0b202bca2cd01fd9db8b019f5d4a",
+  "first_seen_at": "2026-12-02T11:07:05.227Z",
+  "last_seen_at": "2026-12-02T11:07:05.227Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

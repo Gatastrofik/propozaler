@@ -1,0 +1,60 @@
+{
+  "id": "crol:20261123025",
+  "source": "crol",
+  "source_id": "20261123025",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261123025",
+  "title": "HOSTING, LICENSING, UPGRADES, MAINTENANCE AND TECHNICAL SUPPORT OF THE ARCS",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Fire Department",
+  "agency_path": "City of New York > Fire Department",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-01",
+  "due_at": "2026-12-11T14:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-01",
+  "solicitation_number": "05727S0001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods and Services",
+  "selection_method": "Sole Source",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "David  Holmes",
+      "email": "david.holmes@fdny.nyc.gov",
+      "phone": "(718) 999-8162"
+    }
+  ],
+  "submit_to": "9 MetroTech, 5th Floor, 5W-07-K, Brooklyn NY 11201",
+  "attachments": [],
+  "description_text": "Ratification of Minor Rules Violation\n\nPursuant to Section 3-05 of the New York Citys Procurement Policy Board Rules , the Fire Department of New York (FDNY), intends to enter into negotiations for an agreement with Vanguard Direct, Inc to provide ongoing hosting, licensing, upgrades, maintenance and technical support of the ARCS hosted predictive dialer system and mobile application required by the Department for a five (5) year term.\n\nThe FDNY has determined that Vanguard Direct Inc. (Vanguard) is the sole authorized provider of support services for the proprietary software program ARCS used by the Fire Department. Vanguard is the software developer of ARCS (Automated Recruitment Communication System) and are the only company qualified to offer comprehensive system maintenance and support for the system. \n\nPursuant to PPB Rules § 3-05(b), a copy of the Agency Chief Contracting Officer (ACCO) determination letter must be forwarded to the Comptroller within five (5) days of its completion. However, although the Department published the required Notice of Intent in the City Record Online for the prescribed period, the ACCO determination letter was forwarded to the Comptroller after the five-day submission deadline. Accordingly, the Department did not meet the required timeframe for forwarding the determination letter.\n\nThe Department acknowledges that the ACCO determination letter was not forwarded to the Comptroller within the required five-day timeframe. However, the Notice of Intent was publicly advertised, no expressions of interest were received, and the timing violation did not adversely affect the solicitation process, restrict competition, or impact the Department's sole-source determination.\n\nThe proposed contract term is November 21, 2026, through November 19, 2031, with a total contract value of $1,972,425.05.\n\nIf you have questions, please submit these through the Discussion Forum of the subject EPIN in the PASSport system.\n\nPursuant to Section §1-02(h)(1)(ii)(3), of the New York City Procurement Policy Board Rules, the Fire Department of New York (FDNY) is required to publish notice of the ratification of the minor rules violation in the City Record.",
+  "description_fetched_at": "2026-12-02T11:07:05.227Z",
+  "content_hash": "8f8c608d8b9cb59c8d03b748e6355000531044ab40193e649dcde7bf8808c494",
+  "first_seen_at": "2026-12-02T11:07:05.227Z",
+  "last_seen_at": "2026-12-02T11:07:05.227Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 4,
+    "matched": [
+      "bonus:software:software",
+      "bonus:software:licensing",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

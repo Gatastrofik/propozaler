@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261124028",
+  "source": "crol",
+  "source_id": "20261124028",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124028",
+  "title": "EV Mechanical Training",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Citywide Administrative Services",
+  "agency_path": "City of New York > Citywide Administrative Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-01",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-01",
+  "solicitation_number": "85627U0022001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Other",
+  "set_aside": null,
+  "estimated_value": 19645,
+  "contacts": [
+    {
+      "name": "Marie Acevedo",
+      "email": "macevedo@dcas.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "EV technical training for citywide fleet repair mechanics - 6 training sessions",
+  "description_fetched_at": "2026-12-02T11:07:05.227Z",
+  "content_hash": "6410a3ca84303f55bc85cd24879c00ec9fff94ea6551a609684bd27233e45a7f",
+  "first_seen_at": "2026-12-02T11:07:05.227Z",
+  "last_seen_at": "2026-12-02T11:07:05.227Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

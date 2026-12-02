@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261124024",
+  "source": "crol",
+  "source_id": "20261124024",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124024",
+  "title": "IT Consulting Services for CurRent NYC Project",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Dept. of Social Svcs/Human Resources Administration",
+  "agency_path": "City of New York > Dept. of Social Svcs/Human Resources Administration",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-01",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-01",
+  "solicitation_number": "06926G0027001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Intergovernmental Purchase",
+  "set_aside": null,
+  "estimated_value": 186000,
+  "contacts": [
+    {
+      "name": "Nancy Bonilla",
+      "email": "bonillan@dss.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "DSS/ITS is requesting your approval of a new award for a total contract amount of $186,000.00 awarded to Innovee Consulting LLC. The period of performance will be for thirty-six (36) months from February 1, 2027 to January 31, 2030.",
+  "description_fetched_at": "2026-12-02T11:07:05.227Z",
+  "content_hash": "65cb757d2e49f2c3328c1767810353a3a1b593d7599e4d9cee969eee42598228",
+  "first_seen_at": "2026-12-02T11:07:05.227Z",
+  "last_seen_at": "2026-12-02T11:07:05.227Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

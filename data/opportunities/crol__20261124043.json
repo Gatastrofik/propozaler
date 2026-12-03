@@ -1,0 +1,60 @@
+{
+  "id": "crol:20261124043",
+  "source": "crol",
+  "source_id": "20261124043",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124043",
+  "title": "Request for Bids for Varonis Software Licensing",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "NYC Health + Hospitals",
+  "agency_path": "City of New York > NYC Health + Hospitals",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-02",
+  "due_at": "2026-12-11T15:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-02",
+  "solicitation_number": "MHP-111",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Competitive Sealed Bids",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Kathleen Nolan",
+      "email": "procurement@metroplus.org",
+      "phone": "(212) 908-8730"
+    }
+  ],
+  "submit_to": "50 Water Street, 7th Floor, New York, NY 10004",
+  "attachments": [],
+  "description_text": "MetroPlus seeks to purchase licensing for Varonis\u001a data security software platform as a service in order to provide additional oversight and monitoring to maintain proper privacy and compliance.",
+  "description_fetched_at": "2026-12-03T11:07:01.463Z",
+  "content_hash": "2084f868b7a9ebb52ae6792c47b010a84d6802462261f6b8efb2344833b704e8",
+  "first_seen_at": "2026-12-03T11:07:01.463Z",
+  "last_seen_at": "2026-12-03T11:07:01.463Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 4,
+    "matched": [
+      "bonus:software:software",
+      "bonus:software:platform",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

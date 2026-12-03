@@ -1,0 +1,53 @@
+{
+  "id": "crol:20261124050",
+  "source": "crol",
+  "source_id": "20261124050",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124050",
+  "title": "SIX-MONTH NAE WITH VOICECAST",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Dept. of Social Svcs/Human Resources Administration",
+  "agency_path": "City of New York > Dept. of Social Svcs/Human Resources Administration",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-02",
+  "due_at": "2026-12-09T20:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-02",
+  "solicitation_number": "06926N0010",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Human Services/Client Services",
+  "selection_method": "Negotiated Acquisition",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "HRA/Career Services intends to enter into a Negotiated Acquisition Extension (NAE) contract with Voicecast Systems Inc. for the period  from 9/1/26 to 2/28/27, to continue the services of providing critical, expedited text message notificatisons regarding job vacancies, career fairs and essential announcements to New York City residents receiving SNAP and Cash Assistance. The value of the contract is $150,000.00. HRA/Career Services seek to continue mobile communication services with Voicecast Systems Inc. as a bridge until the MWBE purchase is awarded. Doing so will ensure continuity of a vital service. Procurement and award are in accordance with PPB Rule Section 3-04(b)(2)(iii) for the reasons set forth herein.",
+  "description_fetched_at": "2026-12-03T11:07:01.463Z",
+  "content_hash": "d27d5786a881da3ff7e691acfa2bb9a9f95c9736ec3b609a59a5ac4e62e59e01",
+  "first_seen_at": "2026-12-03T11:07:01.463Z",
+  "last_seen_at": "2026-12-03T11:07:01.463Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Human Services/Client Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

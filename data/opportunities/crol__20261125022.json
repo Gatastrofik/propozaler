@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261125022",
+  "source": "crol",
+  "source_id": "20261125022",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261125022",
+  "title": "BPO Paint Supplies",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Dept. of Social Svcs/Human Resources Administration",
+  "agency_path": "City of New York > Dept. of Social Svcs/Human Resources Administration",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-02",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-02",
+  "solicitation_number": "06927W0013001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": 50000,
+  "contacts": [
+    {
+      "name": "Thomas_HRA Tsang",
+      "email": "tsangtho@dss.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "FY27 BPO Blanket Purchase Order request for $50,000.00 for the purchase of various Paints needed for the maintenance and repair of various buildings throughout all HRA facilities. The period of service is 7/1/2026-6/30/2027. Total Amount: $ 50,000.00. Budget Code: 9911-169. Period of Service: 7/01/2026-06/30/2027",
+  "description_fetched_at": "2026-12-03T11:07:01.463Z",
+  "content_hash": "3989d47a2a7da64386b33c63148e58b5e690bd3ab6eb45afe0f562484e157216",
+  "first_seen_at": "2026-12-03T11:07:01.463Z",
+  "last_seen_at": "2026-12-03T11:07:01.463Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

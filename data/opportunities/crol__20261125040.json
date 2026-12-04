@@ -1,0 +1,53 @@
+{
+  "id": "crol:20261125040",
+  "source": "crol",
+  "source_id": "20261125040",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261125040",
+  "title": "FY28 NAE for Third Street Women's Residence",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Homeless Services",
+  "agency_path": "City of New York > Homeless Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-03",
+  "due_at": "2026-12-10T20:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-03",
+  "solicitation_number": "07127N0005",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Human Services/Client Services",
+  "selection_method": "Negotiated Acquisition",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "Department of Homeless Services (DHS) intends to enter into a Negotiated Acquisition Extension (NAE) contract with Henry Street Settlement for providing shelter services at Third Street Women's Residence, located at 282 East 3rd Street, NY, NY 10009. The proposed NAE term will be from July 1, 2027, through June 30, 2028, with contract amount of $4,223,594. Procurement and award are in accordance with PPB Rules Section 3-04(b)(2)(iii) for the reasons set forth herein.",
+  "description_fetched_at": "2026-12-04T11:05:49.100Z",
+  "content_hash": "d4793957affcde008650f01d565f03e6a20cded22c986042a26057cd71ee19cc",
+  "first_seen_at": "2026-12-04T11:05:49.100Z",
+  "last_seen_at": "2026-12-04T11:05:49.100Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Human Services/Client Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

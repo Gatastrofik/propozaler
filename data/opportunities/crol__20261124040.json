@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261124040",
+  "source": "crol",
+  "source_id": "20261124040",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124040",
+  "title": "SMD_A&CM_RFQ #522189 - Green Infrastructure and Waste Yards at Breukelen-Sheepshead Houses",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "Housing Authority",
+  "agency_path": "City of New York > Housing Authority",
+  "buyer_level": "authority",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-03",
+  "due_at": "2027-01-04T11:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-03",
+  "solicitation_number": "522189",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Construction/Construction Services",
+  "selection_method": "Competitive Sealed Bids",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Jennifer Xie",
+      "email": "jennifer.xie@nycha.nyc.gov",
+      "phone": "(212) 306-6487"
+    }
+  ],
+  "submit_to": "90 Church Street, New York, NY 10007",
+  "attachments": [],
+  "description_text": "Scope of work:\n\nInstallation of subsurface detention/ retention systems, drainage structures, landscaping, landscape furnishings, and waste yard renovations. Demolition of existing concrete and asphalt pavement, excavation.  New stormwater drainage structures and drain lines, concrete and asphalt pavement, concrete walls and curbs, exterior auger garbage compactors (including electrical conduit/ wiring and connections) and all appurtenances, hose bibbs and associated water supply lines, various valves and controls, exterior lighting and associated electrical appurtenances, shipping containers for recycling material storage, various steel bar and louver fencing and associated gates, fixed bollards, various plant materials and seed with topsoil.\n\nRFQ Solicitation Timetable\n\nA non-mandatory virtual pre-bid conference will be held on 12/09/2026 at 11:00 AM, via Microsoft Teams. Pre bid Teams Meeting information: (646) 838-1534 Conference ID: (261 934 192 677 538 5) Passcode: nd2os2nk. Although attendance is not mandatory; it is strongly recommended that all interested vendors attend.\n\nhttps://teams.microsoft.com/meet/2619341926775385?p=9SFAyPUXLetQMFx7Sn\n\nAll questions related to this RFQ are to be submitted via email to the A&CM Procurement Unit at acm.procurement@nycha.nyc.gov with the RFQ number as the Subject line by no later than 12/17/2026 on 2:00PM Bidders will be permitted to ask additional questions at the Pre-bid Conference. Responses to all submitted questions will be available for public viewing in Sourcing under the RFQ. \n\nBid Submission Requirements\n\nVendors shall electronically upload a single .pdf containing ALL components of the bid into iSupplier by the RFQ Bid Submission Deadline.   NYCHA will NOT accept hardcopy Bids or bids via e-mail, fax, or mail. \n\nInstructions for registering for iSupplier can be found at http://www1.nyc.gov/site/nycha/business/isupplier-vendor-registration.page\n\nAfter Bidder registers for iSupplier, it typically takes 24 to 72 hours for Bidder\u001as iSupplier profile to be approved. \n\nIt is Vendors\u001a sole responsibility to complete iSupplier registration and submit its Bid before the RFQ Bid Submission Deadline.  NYCHA is not responsible for delays caused by technical difficulty or caused by any other occurrence. \n\nFor assistance regarding iSupplier please email procurement@nycha.nyc.gov",
+  "description_fetched_at": "2026-12-04T11:05:49.100Z",
+  "content_hash": "83323ac9bf9d4a8773e91eda81663c45b17bcb505978563f1687606839097666",
+  "first_seen_at": "2026-12-04T11:05:49.100Z",
+  "last_seen_at": "2026-12-04T11:05:49.100Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Construction/Construction Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

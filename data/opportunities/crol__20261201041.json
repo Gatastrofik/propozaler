@@ -1,0 +1,52 @@
+{
+  "id": "crol:20261201041",
+  "source": "crol",
+  "source_id": "20261201041",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261201041",
+  "title": "78127Y0073-Risk Assessment Licenses",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Probation",
+  "agency_path": "City of New York > Probation",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-04",
+  "due_at": "2026-12-15T00:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-04",
+  "solicitation_number": "78127Y0073",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "Request for Information",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "Pursuant to Section 3-05 of the Procurement Policy Board (PPB) Rules, the New York City Department of Probation (DOP) intends to enter into a Sole Source contract with Multi-Health Systems Inc. (MHS) for the continued provision of proprietary risk and needs assessment licenses, including the Level of Service Inventory\u001aRevised (LSI-R), Level of Service Inventory\u001aRevised: Screening Version (LSI-R:SV), and Youth Level of Service/Case Management Inventory 2.0 (YLS/CMI 2.0).\n\nThe proposed contract term is December 1, 2026, through June 30, 2028, with three (3) one-year renewal options. These assessment instruments are currently utilized by DOP Probation Officers to evaluate risk and needs, determine appropriate supervision levels, develop individualized case plans, and support evidence-based supervision practices. The instruments are approved by the New York State Division of Criminal Justice Services (DCJS) and integrated into DOP's existing Caseload Explorer case management system. Continued access to the licenses is necessary to maintain DOP's existing assessment operations and compliance with applicable State requirements.\n\nEntities capable of legally providing these assessment instruments, authorized licenses, or an acceptable alternative meeting DOP's operational, technical, and regulatory requirements may express interest and submit qualifications by responding to the RFI EPIN 78127Y0073 in PASSPort or by emailing CJeffrey@probation.nyc.gov. Submissions are due December 15 at 5:00 P.M. EST.",
+  "description_fetched_at": "2026-12-05T11:05:51.898Z",
+  "content_hash": "ab581d7381f571a173697cbb76ea0cb12ea5df4a48ad1ee41f2d1759d4cd135c",
+  "first_seen_at": "2026-12-05T11:05:51.898Z",
+  "last_seen_at": "2026-12-05T11:05:51.898Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

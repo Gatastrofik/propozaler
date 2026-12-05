@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261130003",
+  "source": "crol",
+  "source_id": "20261130003",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261130003",
+  "title": "Goods & Maintenance on ANDE 6C Instrument I7068 Bundle Package - 26MC029",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Chief Medical Examiner",
+  "agency_path": "City of New York > Chief Medical Examiner",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-04",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-04",
+  "solicitation_number": "81624S0003001R001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "Renewal",
+  "set_aside": null,
+  "estimated_value": 149830,
+  "contacts": [
+    {
+      "name": "Mai Mikhaeil",
+      "email": "mmikhaeil@ocme.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "3 years of service\n\nANDE Corp is the sole manufacturer and distributor. ANDE Corp has certified they have no third-party resellers or service providers of the ANDE 6C Instrument. Public notice of our intention to enter into a sole source award with ANDE Corp received no expression of interest.",
+  "description_fetched_at": "2026-12-05T11:05:51.898Z",
+  "content_hash": "3c7a48640d27c9c2966b50b519d3c01c3cfc8f7a01ec7d9b3b7b9ed9246d622d",
+  "first_seen_at": "2026-12-05T11:05:51.898Z",
+  "last_seen_at": "2026-12-05T11:05:51.898Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

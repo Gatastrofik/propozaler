@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261130005",
+  "source": "crol",
+  "source_id": "20261130005",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261130005",
+  "title": "EMT Training Course",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Correction",
+  "agency_path": "City of New York > Correction",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-04",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-04",
+  "solicitation_number": "07226U0007002",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Other",
+  "set_aside": null,
+  "estimated_value": 91400,
+  "contacts": [
+    {
+      "name": "Patrick Miller",
+      "email": "patrick.miller@doc.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "EMT training course up to 20 participants, equipping them with the knowledge, skills, and certifications required to perform emergency medical services in compliance with 1 YS standards and achieve New York State EMT Certification. \u001aKey Milestones: - Month 1: Orientation, Lectures and Practical Skills teaching sessions - Month 2: Continuation of above & Make-Up and Review Days - Month 3: Final training / Exam Preparation / NYS Practical Skills Exam / NYS Written Exam via Group Scheduling Total Cost: $40,600",
+  "description_fetched_at": "2026-12-05T11:05:51.898Z",
+  "content_hash": "ddb0271a08cedf4ef5b669410ac3f569623090a2ef89eb9942257a844fa0c422",
+  "first_seen_at": "2026-12-05T11:05:51.898Z",
+  "last_seen_at": "2026-12-05T11:05:51.898Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

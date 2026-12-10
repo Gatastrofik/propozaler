@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261202014",
+  "source": "crol",
+  "source_id": "20261202014",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261202014",
+  "title": "DOC - Kosher Foods C4",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Citywide Administrative Services",
+  "agency_path": "City of New York > Citywide Administrative Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-08",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-08",
+  "solicitation_number": "85727B0010002",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "Competitive Sealed Bids",
+  "set_aside": null,
+  "estimated_value": 125912,
+  "contacts": [
+    {
+      "name": "Alla Gaydukova",
+      "email": "agaydukova@dcas.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "The sponsoring agency is Department of Correction (\u001aDOC\u001a). This will be a 1-year RC.",
+  "description_fetched_at": "2026-12-10T11:05:40.256Z",
+  "content_hash": "8ee0287cf1c591287ca52c5ef6d7adb103e5846f33cb15ff89cdd8d60b1ac371",
+  "first_seen_at": "2026-12-10T11:05:40.256Z",
+  "last_seen_at": "2026-12-10T11:05:40.256Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

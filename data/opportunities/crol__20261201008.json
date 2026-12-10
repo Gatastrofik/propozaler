@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261201008",
+  "source": "crol",
+  "source_id": "20261201008",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261201008",
+  "title": "FY 27 BPO Blanket Purchase Various Electrical & Hardware",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Dept. of Social Svcs/Human Resources Administration",
+  "agency_path": "City of New York > Dept. of Social Svcs/Human Resources Administration",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-07",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-07",
+  "solicitation_number": "06927W0024001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": 100000,
+  "contacts": [
+    {
+      "name": "Peter_DSS Faheem",
+      "email": "faheemp@dss.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "For the maintenance and repair for various building throughout all HRA facilities. Items include various handheld tools and outdoor equipment and supplies. The period of service is 7/1/2026-6/30/2027.",
+  "description_fetched_at": "2026-12-10T11:05:40.256Z",
+  "content_hash": "de59132ca7d73fd2eee43d6d05ef98a3e6115089fa958c1d1ce39af841d68432",
+  "first_seen_at": "2026-12-10T11:05:40.256Z",
+  "last_seen_at": "2026-12-10T11:05:40.256Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

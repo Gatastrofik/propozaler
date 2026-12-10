@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261202033",
+  "source": "crol",
+  "source_id": "20261202033",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261202033",
+  "title": "Rental of CUNY Facilities and Audio Visual Equipment to Host Greenthumb's Grow Together Conference",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Parks and Recreation",
+  "agency_path": "City of New York > Parks and Recreation",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-09",
+  "due_at": "2026-12-18T10:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-09",
+  "solicitation_number": "84627T0002001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods and Services",
+  "selection_method": "Government to Government",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Winsome Miles",
+      "email": "winsome.miles@parks.nyc.gov",
+      "phone": "(212) 830-7814"
+    }
+  ],
+  "submit_to": "24 West 61st Street, 3rd Floor, New York, NY 10023",
+  "attachments": [],
+  "description_text": "The Department of Parks and Recreation intends to enter into a Govt to Govt negotiation with another government entity, under section 3-13 of the PPB Rules.\n\nThe rental of facility and audio visual equipment such as (classrooms, auditorium, conference rooms, cafeteria, etc.) from CUNY Graduate School Auxiliary Enterprise Corporation, with address at 365 Fifth Avenue, New York, 10016.\n\nThe Graduate Center/CUNY will host a one (1) day Greenthumb GrowTogether conference commencing on Saturday, May 1, 2027 at 7:00 A.M. and ending Saturday, May 1, 2027 at 7:00 P.M.\n\nAny firm that would like to express their interest in providing services for similar projects in the future may do so by phone and joining the City Bidder\u001as list by filling out the NYC-FMS Vendor Enrollment form at https://a127-pip.nyc.gov/webapp/PRDPCW/SelfService to enroll your organization with the City of New York.\n\nThe Vendor has been selected by Government to Government Purchase, pursuant to Section 3-13 of the Procurement Policy Board Rules.",
+  "description_fetched_at": "2026-12-10T11:05:40.256Z",
+  "content_hash": "6002d91fe6fae9e56508fad9b27240ea440a196f50c28678040befbb0b15a3fd",
+  "first_seen_at": "2026-12-10T11:05:40.256Z",
+  "last_seen_at": "2026-12-10T11:05:40.256Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

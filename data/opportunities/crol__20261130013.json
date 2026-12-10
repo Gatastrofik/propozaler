@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261130013",
+  "source": "crol",
+  "source_id": "20261130013",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261130013",
+  "title": "Bid Extension: BH4NYC Loan Repayment Program Evaluator",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "NYC Health + Hospitals",
+  "agency_path": "City of New York > NYC Health + Hospitals",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-07",
+  "due_at": "2027-01-22T17:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-07",
+  "solicitation_number": "2888",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Request for Proposals",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Bennett Mahler",
+      "email": "rfp_contacts@nychhc.org",
+      "phone": "(646) 584-4069"
+    }
+  ],
+  "submit_to": "50  Water Street, 5th Floor, New York, NY 10004",
+  "attachments": [],
+  "description_text": "Program Background\n\nLoan repayment has emerged as a key lever for driving systems change in New York City's behavioral health landscape. It removes financial barriers that often prevent skilled professionals from working in high-need areas, promoting a more equitable distribution of care, and driving workforce recruitment and retention outcomes. \n\nThe BH4NYC Loan Repayment Program (BH4NYC) has strengthened NYC Health + Hospital\u001as ability to recruit, retain, and support staff across the system in ways that were not previously possible. Through BH4NYC, the health system was able to significantly expand patient reach, generate significant cost savings by reopening critical inpatient beds, reduce reliance on expensive temporary staff, and prevent Emergency Department visits by providing consistent outpatient care. Since inception in 2022, the program has awarded $7.3M in funding to 244 NYC Health + Hospitals behavioral health providers.\n\nProcurement Goals\n\nThe Office of Behavioral Health seeks to contract with a program evaluation vendor to provide comprehensive analysis of  BH4NYC in accordance with the key criteria, deliverables, and requirements detailed in the following sections of this Request for Proposal (\u001aRFP\u001a). The selected vendor\u001as evaluation will assess BH4NYC\u001as impact on workforce retention and recruitment at NYC Health + Hospitals, clinical and operational outcomes, financial return on investment, and replicability in other health system or social service contexts.",
+  "description_fetched_at": "2026-12-10T11:05:40.256Z",
+  "content_hash": "50ab85a58be87d905b7848dcb309fa428a187c02fa716a4745dedcc79c13e2ee",
+  "first_seen_at": "2026-12-10T11:05:40.256Z",
+  "last_seen_at": "2026-12-10T11:05:40.256Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

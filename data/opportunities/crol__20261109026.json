@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261109026",
+  "source": "crol",
+  "source_id": "20261109026",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261109026",
+  "title": "Homebase Homelessness Prevention Network Program",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Dept. of Social Svcs/Human Resources Administration",
+  "agency_path": "City of New York > Dept. of Social Svcs/Human Resources Administration",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-07",
+  "due_at": "2026-12-08T17:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-07",
+  "solicitation_number": "See below",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Human Services/Client Services",
+  "selection_method": "Renewal",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Stacey Cedeno",
+      "email": "cedenos@dss.nyc.gov",
+      "phone": "(929) 221-5587"
+    }
+  ],
+  "submit_to": "150 Greenwich Street, 31st Floor, New York NY 10007",
+  "attachments": [],
+  "description_text": "The Human Resources Administration of the New York City Department of Social Services intends to renew one (2) contract with the contractors listed below for the Provision of Homebase Homelessness Prevention Network.\n\nProvision of Homebase Homelessness Prevention Network Program\n\n \n\n1. Catholic Charities Community Services Archdiocese of NY\n\n488 Madison Avenue, 3rd Floor, New York, NY 10022\n\nEPIN: 06924P0008003R001\n\nService Area: Bronx 3\n\nTerm: 7/1/2027-6/30/2030\n\n \n\n2. Catholic Charities Community Services Archdiocese of NY\n\n488 Madison Avenue, 3rd Floor, New York, NY 10022\n\nEPIN: 06924P0008004R001\n\nService Area: Bronx 4\n\nTerm: 7/1/2027-6/30/2030",
+  "description_fetched_at": "2026-12-10T11:05:40.256Z",
+  "content_hash": "e10998c2d9e530a0375d45ab21ec0121a882ce4bcfa0022290eb2cc52a8bcd21",
+  "first_seen_at": "2026-12-10T11:05:40.256Z",
+  "last_seen_at": "2026-12-10T11:05:40.256Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Human Services/Client Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

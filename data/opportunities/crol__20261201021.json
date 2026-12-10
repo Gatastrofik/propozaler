@@ -1,0 +1,53 @@
+{
+  "id": "crol:20261201021",
+  "source": "crol",
+  "source_id": "20261201021",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261201021",
+  "title": "Law Library Services for Youth in ACS Secure Detention Facilities",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Administration for Children's Services",
+  "agency_path": "City of New York > Administration for Children's Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-07",
+  "due_at": "2026-12-21T10:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-07",
+  "solicitation_number": "06827N0003",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Human Services/Client Services",
+  "selection_method": "Negotiated Acquisition",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "The Administration for Children\u001as Services, intends to enter into a negotiated acquisition contract, pursuant to Sections 3-04(b)(2)(i)(D) and 3-04(b)(2)(ii) of the Procurement Policy Board Rules, with Youth Justice Network Inc. for the provision of Law Library Services for Youth in ACS Secure Detention Facilities. The contract period is July 1, 2027 through June 30, 2030 with two three-year options to renew.  ACS is publishing this notice of intent for informational purposes.\n\nPer PPB Rule 3-04(b)(2)(ii), there is a limited number of vendors available and able to perform the work and compelling need Per PPB Rule 3-04(b)(2)(i)(D).",
+  "description_fetched_at": "2026-12-10T11:05:40.256Z",
+  "content_hash": "33e00178118d21db07c77e120d558a3ba18b425f14266f8ca3f767184240c9b9",
+  "first_seen_at": "2026-12-10T11:05:40.256Z",
+  "last_seen_at": "2026-12-10T11:05:40.256Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Human Services/Client Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

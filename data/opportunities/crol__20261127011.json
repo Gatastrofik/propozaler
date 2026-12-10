@@ -1,0 +1,52 @@
+{
+  "id": "crol:20261127011",
+  "source": "crol",
+  "source_id": "20261127011",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261127011",
+  "title": "85727B0034-Bid 2700021 Various Open Top Containers and Dolly",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "Citywide Administrative Services",
+  "agency_path": "City of New York > Citywide Administrative Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-07",
+  "due_at": "2027-01-11T10:30:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-07",
+  "solicitation_number": "85727B0034",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "Competitive Sealed Bids",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "Various Open Top Containers and Dolly for the City of New York Department of Environmental Protection. Please see the solicitation documents in PASSPort for additional details. Please submit your proposals by both acknowledging the receipt of the RFx in the Acknowledgement tab and completing your response in the Manage Responses tab in the City's PASSPort System using the following link: Public Portal: nyc.gov/passport Vendor resources and materials can be found at the link below under the 'Finding and Responding to RFx Solicitations' heading. After the Question Deadline, questions regarding this solicitation may not be addressed. If you need additional assistance with PASSPort, please contact the MOCS Service Desk at the link below: MOCS Service Desk: nyc.gov/mocshelp\n\nBid opening Location - Virtual Bid Opening will be held at 1 Centre Street. For the Virtual Bid Opening, please register using the following link: https://events.gcc.teams.microsoft.com/event/fb275df0-296e-492e-add4-0b642719146a@32f56fc7-5f81-4e22-a95b-15da66513bef New York NY 10007Pre bid conference location -Virtual Pre-Bid Conference will be held via Microsoft Teams. Please see link in the description to pre-register for the Pre-Bid Conference.Mandatory: noDate/Time - 2026-12-21 10:30:00",
+  "description_fetched_at": "2026-12-10T11:05:40.256Z",
+  "content_hash": "891ed22da67eeedd9b9d34031b659f4931010e9ac7f3ff6ffbb294294ebb8a45",
+  "first_seen_at": "2026-12-10T11:05:40.256Z",
+  "last_seen_at": "2026-12-10T11:05:40.256Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

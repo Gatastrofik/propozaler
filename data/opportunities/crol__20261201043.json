@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261201043",
+  "source": "crol",
+  "source_id": "20261201043",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261201043",
+  "title": "85727B0005 - DOC Baked Goods Class 2",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Citywide Administrative Services",
+  "agency_path": "City of New York > Citywide Administrative Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-08",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-08",
+  "solicitation_number": "85727B0005002",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "Competitive Sealed Bids",
+  "set_aside": null,
+  "estimated_value": 189900,
+  "contacts": [
+    {
+      "name": "Jordan Williams",
+      "email": "jorwilliams@dcas.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "1 year Requirement Contract (RC) for Baked Goods Class 2. Fully Baked Frozen Muffins for the Department of Correction ('DOC').",
+  "description_fetched_at": "2026-12-10T11:05:40.256Z",
+  "content_hash": "df16f3f9069827470125af8a6f57e2ace2b6797367fa4c22e630d4d16e37bd10",
+  "first_seen_at": "2026-12-10T11:05:40.256Z",
+  "last_seen_at": "2026-12-10T11:05:40.256Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261201002",
+  "source": "crol",
+  "source_id": "20261201002",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261201002",
+  "title": "05727Y0678-057270000505- Survival Systems USA Training Facility Use",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Fire Department",
+  "agency_path": "City of New York > Fire Department",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-07",
+  "due_at": "2026-12-18T14:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-07",
+  "solicitation_number": "05727Y0678",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Request for Information",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Tetyana Sydoruk",
+      "email": "tetyana.sydoruk@fdny.nyc.gov",
+      "phone": "(718) 999-2333"
+    }
+  ],
+  "submit_to": ".",
+  "attachments": [],
+  "description_text": "Pursuant to Section 3-05 of the NYC Procurement Policy Board Rules the New York City Fire Department (FDNY) intends to enter into sole source negotiations with Survival Systems USA to procure Training Tank Facility Use per Specification located in the Documents Tab of this RFI.\n\nAny vendor, besides Survival Systems USA, that believes they can provide Training Tank Facility Use is invited to express its interest by submitting a response in PASSPort. Complete the Acknowledgement tab and submit a response in the Document Submision Tab. If you have questions about the details of the RFx please submit them through the Discussion with buyer tab.\n\nVendor resources and materials can be found at the link below under the Findings and Responding to RFx (Solicitations) heading:https://www.nyc.gov/assets/mocs/downloads/PASSPort/learning-to-use-passport/Finding_and_Responding_to_RFx_Vendor_Manual.pdf\n\nIf you need additional assistance, please contact MOCS Service desk at https://mocssupport.atlassian.net/servicedesk/customer/portal/8, once there click on Request Assistance to Submit your question.",
+  "description_fetched_at": "2026-12-10T11:05:40.256Z",
+  "content_hash": "329cbac3a9949cbe72c9c925eef4efd3ecc5439bd0cb2ed2fa03b6d7776d5b14",
+  "first_seen_at": "2026-12-10T11:05:40.256Z",
+  "last_seen_at": "2026-12-10T11:05:40.256Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

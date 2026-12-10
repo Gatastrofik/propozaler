@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261201035",
+  "source": "crol",
+  "source_id": "20261201035",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261201035",
+  "title": "BPO Sit to Stand desks",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Dept. of Social Svcs/Human Resources Administration",
+  "agency_path": "City of New York > Dept. of Social Svcs/Human Resources Administration",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-08",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-08",
+  "solicitation_number": "06927W0011001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": 100000,
+  "contacts": [
+    {
+      "name": "Thomas_HRA Tsang",
+      "email": "tsangtho@dss.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "The agency\u001as current computer modernization initiative introduces all in-one desktops paired with a second monitor to improve multitasking and standardize technology. However, the existing sit-to-stand desks used by employees with accommodations were designed for single-monitor setups and cannot be modified to support the new hardware. Replacing these units is necessary to fulfill our legal obligation to provide reasonable accommodation while ensuring staff can effectively utilize the upgraded workstation technology. Period of Service: 7/01/2026-12/30/2026.",
+  "description_fetched_at": "2026-12-10T11:05:40.256Z",
+  "content_hash": "fe3da038e50edd11f36885b396e8f808ecbcf7aa358287ce8b6825466b84ffe7",
+  "first_seen_at": "2026-12-10T11:05:40.256Z",
+  "last_seen_at": "2026-12-10T11:05:40.256Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

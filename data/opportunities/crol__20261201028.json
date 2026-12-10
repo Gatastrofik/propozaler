@@ -1,0 +1,52 @@
+{
+  "id": "crol:20261201028",
+  "source": "crol",
+  "source_id": "20261201028",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261201028",
+  "title": "BIN Senior Applications Developer",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "City Planning",
+  "agency_path": "City of New York > City Planning",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-08",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-08",
+  "solicitation_number": "03027W0002001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": 346369.75,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": null,
+  "description_fetched_at": null,
+  "content_hash": "811838e1631684f73ab03014b5042e76bba5fa70793b39bb9773799c1d8ae334",
+  "first_seen_at": "2026-12-10T11:05:40.256Z",
+  "last_seen_at": "2026-12-10T11:05:40.256Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261202002",
+  "source": "crol",
+  "source_id": "20261202002",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261202002",
+  "title": "CUNY Central Office \u001a Office Renovation",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "City University",
+  "agency_path": "City of New York > City University",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-08",
+  "due_at": "2026-12-29T23:59:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-08",
+  "solicitation_number": "CO-CUCF-22-26",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Construction/Construction Services",
+  "selection_method": "Competitive Sealed Bids",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "CUNY Builds",
+      "email": "cuny.builds@cuny.edu",
+      "phone": "(646) 664-2700"
+    }
+  ],
+  "submit_to": ".",
+  "attachments": [],
+  "description_text": "To view and download the documents for this solicitation, please visit our website www.cuny.edu/cunybuilds.\n\nPursuant to State Finance Law § 139-j and § 139-k, this solicitation includes and imposes certain restrictions on communications between CUCF and a Proposer during the procurement process. Further information about these requirements can be found on the New York State Office of General Services (OGS) website at: https://www.ogs.ny.gov/acpl/.",
+  "description_fetched_at": "2026-12-10T11:05:40.256Z",
+  "content_hash": "1ff6d18b6ce35cd50f51b9dee71f1e7a2afb1ea28c8c017309c4c73a85b2f5cd",
+  "first_seen_at": "2026-12-10T11:05:40.256Z",
+  "last_seen_at": "2026-12-10T11:05:40.256Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Construction/Construction Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261202039",
+  "source": "crol",
+  "source_id": "20261202039",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261202039",
+  "title": "Brooklyn Bridge Park Maritime Inspection, Design, Construction Administration & Resident Engineering Services",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "Brooklyn Bridge Park",
+  "agency_path": "City of New York > Brooklyn Bridge Park",
+  "buyer_level": "authority",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-09",
+  "due_at": "2027-01-15T16:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-09",
+  "solicitation_number": "BBP Maritime Inspect",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Construction/Construction Services",
+  "selection_method": "Request for Proposals",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "John Zhang",
+      "email": "proposals@bbp.nyc"
+    }
+  ],
+  "submit_to": "334 Furman Street, Brooklyn, NY 11201",
+  "attachments": [],
+  "description_text": "Brooklyn Bridge Park (the \u001aPark\u001a) is an eighty-five (85) acre waterfront park in Brooklyn, NY. Structural inspections have been routinely performed on BBP\u001as pier, wharf, and bulkhead elements since the inception of the park in 2004, with rehabilitation designs and repairs implemented on an ongoing, condition-driven basis. The Park is seeking proposals for professional personnel, specialized equipment, transportation, and incidental materials necessary to perform routine structural inspections, inspection reporting, condition-driven repair design, permitting, bid-phase support and resident engineering services for BBP\u001as waterfront structural elements.",
+  "description_fetched_at": "2026-12-10T11:05:40.256Z",
+  "content_hash": "d34eae849e47006c362763c7e79fdc7725e2199a4da79f5f3ccd113a22c4702c",
+  "first_seen_at": "2026-12-10T11:05:40.256Z",
+  "last_seen_at": "2026-12-10T11:05:40.256Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Construction/Construction Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

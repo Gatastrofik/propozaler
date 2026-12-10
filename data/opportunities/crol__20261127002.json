@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261127002",
+  "source": "crol",
+  "source_id": "20261127002",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261127002",
+  "title": "FY27-30  Community Justice Transitional Network (CJTN) RFP",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Mayor's Office of Criminal Justice",
+  "agency_path": "City of New York > Mayor's Office of Criminal Justice",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-07",
+  "due_at": "2026-12-16T12:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-07",
+  "solicitation_number": "12827P0001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Human Services/Client Services",
+  "selection_method": "Competitive Sealed Proposals",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Adeline Affonso-Wagner",
+      "email": "mocjprocurements@mocj.nyc.gov",
+      "phone": "(646) 769-3850"
+    }
+  ],
+  "submit_to": "1 Centre Street, Room 1012N, New York, NY 10007",
+  "attachments": [],
+  "description_text": "Pursuant to Procurement Policy Board (\u001aPPB\u001a) Rules Section 3-03 the Mayor\u001as Office of Criminal Justice (\u001aMOCJ\u001a) seeks to procure services via Competitive Sealed Proposal (CSP) EPIN#12827P0001 to serve justice-impacted NYC residents in planning for their release and transition into community. MOCJ seeks to do this by establishing the Community Justice Transitional Network (CJTN) which is comprised of three components of service and six competition pools. The first component is for in-custody discharge planning. The second component focuses on in-community transitional wrap around services. The third component focuses on supporting those in an acute rearrest pattern both in-custody and in-community with specialized and responsive care. \n\nMOCJ anticipates awarding to the following providers for the term of January 1, 2027 to June 30th, 2030  for a total not to exceed amount of $84,050,400.00 with two options to renew for a three year period each.\n\n 1. Manhattan\n    1. Housing Works, Inc.\n    2.  Exodus Transitional Community Inc.\n 2. Brooklyn\n    1. The Osborne Association, Inc.\n    2. Housing Works, Inc.\n 3. Queens\n    1.  FedCap NYC Inc.\n    2.  The Fortune Society Inc.\n 4. The Bronx\n    1.  FedCap NYC Inc.\n    2.  The Osborne Association, Inc.\n 5. Staten Island\n    1. Justice Innovation Inc.\n 6. City Wide\n    1. The Osborne Association, Inc.\n    2. Getting Out and Staying Out, Inc.\n    3. Youth Justice Network, Inc.\n    4. EAC Inc.\n    5. The Fortune Society, Inc.\n    6. Center for Community Alternatives, Inc.",
+  "description_fetched_at": "2026-12-10T11:05:40.256Z",
+  "content_hash": "36d2aed93849269c816088f933c34cfe88f8aec32dbeb2150488779af3512363",
+  "first_seen_at": "2026-12-10T11:05:40.256Z",
+  "last_seen_at": "2026-12-10T11:05:40.256Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Human Services/Client Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

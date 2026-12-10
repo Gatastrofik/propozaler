@@ -3,7 +3,7 @@
   "source": "crol",
   "source_id": "20261125008",
   "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261125008",
-  "title": "02201602_Jacobi_MDF",
+  "title": "Correction: 02201602_Jacobi_MDF",
   "notice_type": "solicitation",
   "notice_type_raw": "Solicitation",
   "agency": "NYC Health + Hospitals",
@@ -18,7 +18,7 @@
   "due_at": "2027-01-14T11:00:00-05:00",
   "due_at_source": "crol",
   "archive_at": "2026-12-02",
-  "solicitation_number": "22202201- ENY- ADA-",
+  "solicitation_number": "02201602_Jacobi_MDF",
   "naics": [],
   "psc": null,
   "category_raw": "Construction Related Services",
@@ -35,11 +35,18 @@
   "submit_to": "55 Water Street, OFD, 25th Floor, New York, NY 10041",
   "attachments": [],
   "description_text": "PROJECT AND LOCATION: Building 1 MDF_ Jacobi Medical Center, 1400 Pelham Parkway South, Bronx, NY 10461\n\nMANDATORY PRE-BID MEETING INFORMATION\n\nOnly bidders who attend the mandatory pre-bid meeting will be allowed to bid. The mandatory pre-bid meetings are scheduled for:\n\no    Wednesday, December 09, 2026, at 10:00 A.M.\no    Thursday, December 10, 2026, at 10:00 A.M.\n\nPRE-BID MEETING LOCATION: 1400 Pelham Parkway South, Bronx, NY 10461, Building #1, Room 2N24\n\nAll bidders must sign in at arrival and sign out upon the conclusion of the meeting.\n\nBid Submission/Delivery: All sealed bids must be submitted either by hand delivery or by mail to NYC Health + Hospitals, 55 Water Street, 25th Floor, New York, NY 10041, and addressed to the assigned Contract Manager or their designee. Electronic submissions will not be accepted.\n\n \n\nBidders must notify the Contract Manager at least two (2) business days before the bid deadline, confirming how the bid will be delivered (hand delivery or mail) and the name of the individual or company responsible for delivery.\n\nAll bids must be received by the specified bid deadline, regardless of delivery method. Late submissions will not be accepted.\n\nREQUESTS FOR INFORMATION (RFI)\n\nTechnical questions must be submitted in writing by email no later than Friday, December 18, 2026 by COB \n\nADDITIONAL INFORMATION\n\nNYC H+H PLA: All Bids shall be in accordance with the terms of the NYC Health and Hospitals (HHC) Project Labor Agreement. The awarded contractor will be required to execute and submit a Letter of Assent to NYC H+H. \n\nCertified Payroll: Beginning January 1, 2026, all certified payrolls for contracts bid on or after December 31, 2025 must be submitted electronically through NYC eComply.\n\nBidder\u001as List: We encourage sub-contractors to attend the pre-bid meetings in order to obtain access to the potential bidder's list. You are encouraged to arrive at least thirty (30) minutes before mandatory meeting start time, and a grace period of no more than fifteen (15) minutes will be granted to late arrivals. Social distancing protocols must be observed, and kindly limit your staff to one person at the meetings.\n\nThe Contractor shall not make subcontracts totaling more than 75% of the Contract Price nor Provide Less than 25% of the Labor Requirement of the Project with the Contractor's own employees.\n\nMWBE: Under Article 15A of The State of New York, the following M/WBE goals apply to this contract: M/WBE 30%. These goals apply to any bid submitted of $500,000 or more. Bidders not complying with these terms will have their bids declared non-responsive. Required Trade Licenses where applicable.",
-  "description_fetched_at": "2026-12-03T11:07:01.463Z",
-  "content_hash": "1bb881c28128264fad636ee1b6b8420d84420e376f01daf0a0f5ab99091e57b6",
+  "description_fetched_at": "2026-12-10T11:05:40.256Z",
+  "content_hash": "677de0a89dc79fa50922c78035988e5ec9ccfd935a92a3f605f795d4b8366932",
   "first_seen_at": "2026-12-03T11:07:01.463Z",
-  "last_seen_at": "2026-12-03T11:07:01.463Z",
-  "changes": [],
+  "last_seen_at": "2026-12-10T11:05:40.256Z",
+  "changes": [
+    {
+      "at": "2026-12-10T11:05:40.256Z",
+      "fields": [
+        "title"
+      ]
+    }
+  ],
   "duplicate_of": null,
   "prefilter": {
     "net_score": 2,

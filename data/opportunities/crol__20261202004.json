@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261202004",
+  "source": "crol",
+  "source_id": "20261202004",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261202004",
+  "title": "roof replacement and structural stabilization of Building 110",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "Trust for Governors Island",
+  "agency_path": "City of New York > Trust for Governors Island",
+  "buyer_level": "authority",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-07",
+  "due_at": "2027-01-29T17:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-07",
+  "solicitation_number": "TGI-D&C-Building110S",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Request for Proposals",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Procurement Manager",
+      "email": "gbids@govisland.org",
+      "phone": "(212) 440-2200"
+    }
+  ],
+  "submit_to": "10 South Street Slip 7, New York, NY 10004",
+  "attachments": [],
+  "description_text": "Governors Island Corporation d/b/a The Trust for Governors Island  is pleased to issue this Request for Proposals to provide general construction services for the roof replacement and structural stabilization of Building 110. The Trust request proposals that cover the full scope of services including, but not limited stabilization and rehabilitation of Building 110\u001as roof structure and supporting elements to prevent further deterioration.",
+  "description_fetched_at": "2026-12-10T11:05:40.256Z",
+  "content_hash": "23b0b34960cfda158019e14c55fde8ce548f74326ca7011f1f447fda96bfdb61",
+  "first_seen_at": "2026-12-10T11:05:40.256Z",
+  "last_seen_at": "2026-12-10T11:05:40.256Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:title:roof",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

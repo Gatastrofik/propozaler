@@ -1,0 +1,53 @@
+{
+  "id": "crol:20261204017",
+  "source": "crol",
+  "source_id": "20261204017",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261204017",
+  "title": "FY28 NAE for Fort Washington Shelter",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Homeless Services",
+  "agency_path": "City of New York > Homeless Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-10",
+  "due_at": "2026-12-17T20:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-10",
+  "solicitation_number": "07127N0004",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Human Services/Client Services",
+  "selection_method": "Negotiated Acquisition",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "The Department Homeless Services (DHS) intends to enter into a Negotiated Acquisition Extension (NAE) contract with Project Renewal, Inc. for providing shelter services at Fort Washington Shelter, located at 651 West 168th Street, New York NY 10032.\n\nThe proposed NAE term will be from July 1, 2027, through June 30, 2028, with contract amount of $12,667,968. Procurement and award are in accordance with PPB Rules Section 3-04(b)(2)(iii) for the reasons set forth herein.",
+  "description_fetched_at": "2026-12-11T11:05:47.612Z",
+  "content_hash": "2ec3f52ad5fea92293d35f4775509d05a5762d00b9e1fb9c11423e503f26faf9",
+  "first_seen_at": "2026-12-11T11:05:47.612Z",
+  "last_seen_at": "2026-12-11T11:05:47.612Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Human Services/Client Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

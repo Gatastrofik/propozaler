@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261203016",
+  "source": "crol",
+  "source_id": "20261203016",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261203016",
+  "title": "FY28 - SA Creston Shelter (69 beds)",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Homeless Services",
+  "agency_path": "City of New York > Homeless Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-10",
+  "due_at": "2026-12-11T17:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-10",
+  "solicitation_number": "07123P8001KXLR001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Human Services/Client Services",
+  "selection_method": "Renewal",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Kelly Conliffe",
+      "email": "keconliffe@dhs.nyc.gov",
+      "phone": "(212) 361-8579"
+    }
+  ],
+  "submit_to": "150 Greenwich Street, 37th Floor, New York, NY 10007",
+  "attachments": [],
+  "description_text": "The Department of Homeless Services of the New York City Department of Social Services plans to renew one (1) contract with the contractor currently providing for the provision of shelter facilities for homeless single adults. The renewal term shall be 7/1/2027 to 6/30/2031. Anyone having comments on the Contractor\u001as performance on the proposal renewal contract may contact Kelly Conliffe via e-mail at 212-361-8579. This notice is for informational purposes only.",
+  "description_fetched_at": "2026-12-11T11:05:47.612Z",
+  "content_hash": "76135cecdb969ae9f3893ed8cf18c5a8a0d8db01fc866d542e61b0b21180b004",
+  "first_seen_at": "2026-12-11T11:05:47.612Z",
+  "last_seen_at": "2026-12-11T11:05:47.612Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Human Services/Client Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

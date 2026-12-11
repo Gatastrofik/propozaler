@@ -3,7 +3,7 @@
   "source": "crol",
   "source_id": "20261124014",
   "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261124014",
-  "title": "Request for Information (RFI) for Member Experience and Journey Measurement Platform",
+  "title": "Correction: Request for Information (RFI) for Member Experience and Journey Measurement Platform",
   "notice_type": "solicitation",
   "notice_type_raw": "Solicitation",
   "agency": "NYC Health + Hospitals",
@@ -35,11 +35,18 @@
   "submit_to": "50 Water Street, 7th Floor, New York, NY 10004",
   "attachments": [],
   "description_text": "The purpose of this RFI is to identify a suitable vendor to provide a member experience and journey measurement platform. This Request for Information (RFI) is for informational purposes only, and no contract will be awarded as a result of this RFI. A vendor\u001as response to the RFI will have no impact on the evaluation of responses to any subsequent Request for Proposals (RFP) released. Responses will be used solely for information and planning purposes.",
-  "description_fetched_at": "2026-12-10T11:05:40.256Z",
-  "content_hash": "0515536fe27853276601b5dd3ba98dcb859ebc373b932ae1de3332423dbdef70",
+  "description_fetched_at": "2026-12-11T11:05:47.612Z",
+  "content_hash": "75fa9dd31990f39ea4819be4c6b6235ee9572b8ebf45836b1b413a2acc4d0728",
   "first_seen_at": "2026-12-02T11:07:05.227Z",
-  "last_seen_at": "2026-12-10T11:05:40.256Z",
-  "changes": [],
+  "last_seen_at": "2026-12-11T11:05:47.612Z",
+  "changes": [
+    {
+      "at": "2026-12-11T11:05:47.612Z",
+      "fields": [
+        "title"
+      ]
+    }
+  ],
   "duplicate_of": null,
   "prefilter": {
     "net_score": 3,

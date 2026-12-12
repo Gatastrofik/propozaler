@@ -15,7 +15,7 @@
     "zip": null
   },
   "posted_at": "2026-12-07",
-  "due_at": "2027-01-14T16:00:00-05:00",
+  "due_at": "2027-01-15T16:00:00-05:00",
   "due_at_source": "crol",
   "archive_at": "2026-12-07",
   "solicitation_number": "BBP 334 Furman St Ex",
@@ -34,11 +34,18 @@
   "submit_to": "334 Furman Street, Brooklyn, NY 11201",
   "attachments": [],
   "description_text": "Brooklyn Bridge Park (the \u001aPark\u001a) is an eighty-five (85) acre waterfront park in Brooklyn, NY. The 334 Furman Street building is being renovated under a separate contract with a general contractor (the \u001aBase Building Contractor\u001a) to provide office space for BBP\u001as administrative staff on the second and third floors and a public Education Center on the first floor. The renovation includes a relocated storefront entrance, a new interconnecting stair and elevator, and significant base building upgrades. This RFP covers only the fabrication and installation of the first-floor exhibition within the Education Center.\n\nThe first-floor Education Center will feature a 1,500 SF museum quality exhibition primarily designed for children. BBP has engaged Once Future to design the space. The exhibition will include exhibit casework, hands-on interactives, AV/media, graphics and exhibit lighting. The Once Future design documents included as Exhibits 5 and 6 are issued at 100% Construction Documents. Exhibition infrastructure, including electrical and telecom drops and structural wall blocking, is being installed by the Base Building Contractor; the EC shall field-verify all infrastructure locations and identify and coordinate any gaps with the Base Building Contractor, Once Future and the Owner\u001as Representative. On-site installation is anticipated to commence once the Base Building Contractor\u001as schedule shows ready for turnover to EC (currently September 2027).",
-  "description_fetched_at": "2026-12-10T11:05:40.256Z",
-  "content_hash": "e49a0d4b6ee66e82855a38720a6fe7e8e103ffd9d416b9ec3a11ad4c9f9a28c2",
+  "description_fetched_at": "2026-12-12T11:05:39.948Z",
+  "content_hash": "ea6e4e2dc7896c771965432f4876de8b4d05202a7a4fce7783a2ab0ab3faf372",
   "first_seen_at": "2026-12-10T11:05:40.256Z",
-  "last_seen_at": "2026-12-10T11:05:40.256Z",
-  "changes": [],
+  "last_seen_at": "2026-12-12T11:05:39.948Z",
+  "changes": [
+    {
+      "at": "2026-12-12T11:05:39.948Z",
+      "fields": [
+        "due_at"
+      ]
+    }
+  ],
   "duplicate_of": null,
   "prefilter": {
     "net_score": 2,

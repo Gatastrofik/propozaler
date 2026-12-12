@@ -1,0 +1,52 @@
+{
+  "id": "crol:20261202015",
+  "source": "crol",
+  "source_id": "20261202015",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261202015",
+  "title": "05627Y0274-SEM and EDS Instruments",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Police Department",
+  "agency_path": "City of New York > Police Department",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-11",
+  "due_at": "2026-12-23T00:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-11",
+  "solicitation_number": "05627Y0274",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "Request for Information",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "Pursuant to Section 3-05 of the NYC Procurement Policy Board Rules, it is the intent of the New York City Police Department (\u001aNYPD\u001a) to enter into sole source negotiations with NanoScience Instruments ('NanoScience') with the expectation that the vendor will be awarded a contract with the NYPD to provide two (2) ThermoFisher Scientific Phenom G3 ParticleX Scanning Electron Microscope (SEM) and Energy-Dispersive X-Ray Spectroscopy (EDS} Instruments ('SEM and EDS Instruments'). \n\nThe contract will provide for the manufacture and delivery of two SEM and EDS Instruments.  This instruments will be utilized to identify and compare the inorganic components in primer gunshot residue, paint, chemical unknowns and explosives. \n\nNanoScience is the sole distributor of SEM and EDS Instruments. The NYPD is of the belief that NanoScience is the only vendor legally authorized to distribute this specialized item.\n\nAny vendor besides NanoScience that believes that it can provide two SEM and EDS Instruments to the NYPD is invited to do so.  Please respond in PASSPort to the Expression of Interest by answering the applicable Question in the Questionnaire Section of the Manage Responses tab and uploading a required response in the Document Submission Setup tab. \n\nIf you have questions about the details of the RFx, please submit them through the Discussion with Buyer tab or e-mail contracts@nypd.org.",
+  "description_fetched_at": "2026-12-12T11:05:39.948Z",
+  "content_hash": "6b0bcc4fa4d976b54056cb71983bc239aa8e89658284aa51137ae511b51ec67b",
+  "first_seen_at": "2026-12-12T11:05:39.948Z",
+  "last_seen_at": "2026-12-12T11:05:39.948Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

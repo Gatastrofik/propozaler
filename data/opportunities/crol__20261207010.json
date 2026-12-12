@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261207010",
+  "source": "crol",
+  "source_id": "20261207010",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261207010",
+  "title": "Heavy Duty Cleaning Services for Queens",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Dept. of Social Svcs/Human Resources Administration",
+  "agency_path": "City of New York > Dept. of Social Svcs/Human Resources Administration",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-11",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-11",
+  "solicitation_number": "06927W0027001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": 250000,
+  "contacts": [
+    {
+      "name": "Peter_DSS Faheem",
+      "email": "faheemp@dss.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "The Adult Protective Services(APS) program arranges for needs assessments, care management and service delivery to impaired adults who have no one willing and able to help in a responsible manner. Heavy duty cleaning (HDC) services enable HRA/APS to prevent eviction and/or to place home care services into client\u001as residence, enabling impaired adults to remain in a community setting as an alternative to premature or unnecessary costly institutionalization. HDC services includes \u001a cleaning, garbage removal, disinfection and extermination to provide an orderly and hygienic environment. The selected vendor is Clarisa Guerrero for Queens. The information submitted by Clarisa Guerrero demonstrates several years of relevant experience providing Heavy-Duty Cleaning Services under an existing HRA contract, as well as cleaning services for another New York City agency. As the available funding under the current contract has been fully utilized, the new contract will replace the existing agreement and support continuity of services. The vendor\u001as experience also supports the ability to organize the necessary resources, manage services across different sites, and maintain consistent service delivery throughout the contract term. Contract Term: 11/1/2026- 10/30/2027 Budget code: 9725-641-12 Budget: $250,000 Renewal option: None PIN: 27ZSEAP00301",
+  "description_fetched_at": "2026-12-12T11:05:39.948Z",
+  "content_hash": "966e4bb524caecfc579a06dc8017f9f452a61f610b86960ec9a6fffb4cead1ee",
+  "first_seen_at": "2026-12-12T11:05:39.948Z",
+  "last_seen_at": "2026-12-12T11:05:39.948Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

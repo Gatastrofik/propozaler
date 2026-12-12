@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261207008",
+  "source": "crol",
+  "source_id": "20261207008",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261207008",
+  "title": "Uniform Land Use Review Procedure (ULURP)",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Health and Mental Hygiene",
+  "agency_path": "City of New York > Health and Mental Hygiene",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-11",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-11",
+  "solicitation_number": "81626W0057001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": 1500000,
+  "contacts": [
+    {
+      "name": "Damaris Sanders",
+      "email": "dsanders@health.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "Uniform Land Use Review Procedure and Environmental Quality Review Procedure Consulting Services.",
+  "description_fetched_at": "2026-12-12T11:05:39.948Z",
+  "content_hash": "72f972041680fd40c44c1bf07c603e3ddc89feefd87537ff91dca646bf7c85a4",
+  "first_seen_at": "2026-12-12T11:05:39.948Z",
+  "last_seen_at": "2026-12-12T11:05:39.948Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

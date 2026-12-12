@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261207005",
+  "source": "crol",
+  "source_id": "20261207005",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261207005",
+  "title": "HID Identifications Cards",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Correction",
+  "agency_path": "City of New York > Correction",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-11",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-11",
+  "solicitation_number": "07227O0003001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "Intergovernmental Purchase",
+  "set_aside": null,
+  "estimated_value": 96000,
+  "contacts": [
+    {
+      "name": "Angelica Palma",
+      "email": "angelica.palma@doc.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "HID Identifications Cards for the Department of Correction/Shield Room.",
+  "description_fetched_at": "2026-12-12T11:05:39.948Z",
+  "content_hash": "a380880975284e60aff477ace7cb7c6a0f8e9423b4d4a5a9a2740c84f0f6fbd0",
+  "first_seen_at": "2026-12-12T11:05:39.948Z",
+  "last_seen_at": "2026-12-12T11:05:39.948Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

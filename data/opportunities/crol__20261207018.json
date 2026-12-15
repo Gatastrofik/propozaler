@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261207018",
+  "source": "crol",
+  "source_id": "20261207018",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261207018",
+  "title": "VARIOUS PRINTING & PRINT FINISHING EQUIPMENT AND ACCESSORIES FOR THE NYC COUNCIL",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "City Council",
+  "agency_path": "City of New York > City Council",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-14",
+  "due_at": "2026-12-18T13:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-14",
+  "solicitation_number": "102202700004",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods and Services",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Pratima Persaud",
+      "email": "ppersaud@council.nyc.gov",
+      "phone": "(212) 482-5115"
+    }
+  ],
+  "submit_to": "250 Broadway, 16th Floor, New York, NY 10007",
+  "attachments": [],
+  "description_text": "The New York City Council intends to procure various printing & print finishing equipment and accessories utilizing the M/WBE Small Purchase method. This procurement opportunity is limited to businesses certified as New York City minority or women-owned business enterprises pursuant to New York City Charter § 1304.\n\nContact Pratima Persaud at ppersaud@council.nyc.gov for a copy of the RFQ.",
+  "description_fetched_at": "2026-12-15T11:05:40.648Z",
+  "content_hash": "d8357473edc731b53b0777e60c4d1b93ccc90dbf8fe8af0f8d619f6b9386eeb5",
+  "first_seen_at": "2026-12-15T11:05:40.648Z",
+  "last_seen_at": "2026-12-15T11:05:40.648Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261208008",
+  "source": "crol",
+  "source_id": "20261208008",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261208008",
+  "title": "BWS Lab Coat Services 7018075X",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Environmental Protection",
+  "agency_path": "City of New York > Environmental Protection",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-14",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-14",
+  "solicitation_number": "82627W0033001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": 54273,
+  "contacts": [
+    {
+      "name": "Noah Shieh",
+      "email": "noahs@dep.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": null,
+  "description_fetched_at": null,
+  "content_hash": "68b200050fe4d94b56da0d86b98838026fbefaefabbad9ad4aa3406ce116a98c",
+  "first_seen_at": "2026-12-15T11:05:40.648Z",
+  "last_seen_at": "2026-12-15T11:05:40.648Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

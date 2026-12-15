@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261207024",
+  "source": "crol",
+  "source_id": "20261207024",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261207024",
+  "title": "Permanent Supportive Congregate Housing for HASA Clients NY/NY III Program Legacy Houses (30 units)",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Human Resources Administration",
+  "agency_path": "City of New York > Human Resources Administration",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-14",
+  "due_at": "2026-12-18T00:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-14",
+  "solicitation_number": "06922P0034001R001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Human Services/Client Services",
+  "selection_method": "Renewal",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Esther Chan",
+      "email": "chanest@hra.nyc.gov",
+      "phone": "(929) 255-2615"
+    }
+  ],
+  "submit_to": "375 Pearl Street, New York, NY 10038",
+  "attachments": [],
+  "description_text": "The New York City Human Resources Administration, through its Office of HIV/AIDS Services Administration intends to renew one (1) contract with the contractor listed below for the Provision of Permanent Supportive Congregate Housing for Clients under NYNYIII Program.\n\nCAMBA, Inc.\n\n1720 Church Avenue\n\nBrooklyn, New York 11226\n\nEPIN: 06922P0034001R001\n\nSERVICE AREA: Manhattan\n\nTERM: 7/1/2027-6/30/2031\n\nThe renewal term of the contract will be from July 1, 2027 through June 30, 2031. Anyone who has comments on the performance of the contractor, or the proposed renewal of the contract may contact Esther Chan at 929-252-2615. This Notice is for informational purposes only.",
+  "description_fetched_at": "2026-12-15T11:05:40.648Z",
+  "content_hash": "45786040865901e437ce9a35fa801106aae15c1c6ad6eaba5e8652af4fc52e79",
+  "first_seen_at": "2026-12-15T11:05:40.648Z",
+  "last_seen_at": "2026-12-15T11:05:40.648Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Human Services/Client Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

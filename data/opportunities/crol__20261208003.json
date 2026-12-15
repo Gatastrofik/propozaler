@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261208003",
+  "source": "crol",
+  "source_id": "20261208003",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261208003",
+  "title": "Bid 2600063 - Salt Stockpile Coverings - DSNY",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Citywide Administrative Services",
+  "agency_path": "City of New York > Citywide Administrative Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-14",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-14",
+  "solicitation_number": "85727B0001001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "Competitive Sealed Bids",
+  "set_aside": null,
+  "estimated_value": 293025,
+  "contacts": [
+    {
+      "name": "Samirah Samad",
+      "email": "ssamad@dcas.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "Salt Stockpile Coverings for the Department of Sanitation ('DSNY'). This is a 5-year Requirements Contract with one (1) year renewal option (to be exercised at the sole discretion of the City).",
+  "description_fetched_at": "2026-12-15T11:05:40.648Z",
+  "content_hash": "5048a019f998c7790e248a78876344aa65bc3309e1bfa04b01dab4c6b68ff3e5",
+  "first_seen_at": "2026-12-15T11:05:40.648Z",
+  "last_seen_at": "2026-12-15T11:05:40.648Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

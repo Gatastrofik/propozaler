@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261209005",
+  "source": "crol",
+  "source_id": "20261209005",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261209005",
+  "title": "27-00028R - Environmental Regulatory Compliance (ERC) Services in Connection with Contingent & Temporary Staffing",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "School Construction Authority",
+  "agency_path": "City of New York > School Construction Authority",
+  "buyer_level": "authority",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-15",
+  "due_at": "2026-12-29T14:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-15",
+  "solicitation_number": "SCA27-00028R",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Human Services/Client Services",
+  "selection_method": "Request for Proposals",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Aqib Hanif",
+      "email": "ahanif@nycsca.org",
+      "phone": "(718) 752-5196"
+    }
+  ],
+  "submit_to": "25-01 Jackson Avenue, Long Island City, NY 11101",
+  "attachments": [],
+  "description_text": "This solicitation is to obtain services in connection with Contingent & Temporary Staffing. The SCA anticipates awarding up to five (5) contracts to firms that are prequalified by the SCA at the time of contract award. To assist you with your request, the following is a brief summary of services that will be required:\nGeneral Information/Brief Summary:\n\nThe firms selected under this RFP will provide the SCA with services in connection with responding to SCA job order requests by providing candidate resumes from their individual client pools, as necessary, to fill the position requested. The SCA is then responsible for coordinating the placement.\n\nPlease E-MAIL to rfp@nycsca.org for any inquiry regarding this RFP. Upon receipt of the requested information, your request will be forwarded to the User Department for review and consideration. Participation in the RFP process will be pending User Department approval. Please put the Solicitation Pin Number as the subject of your email. If you are interested in participating in this RFP, please contact the SCA by December 29, 2026. Any requests received after this deadline will not be considered.\n\nIn your e-mail you MUST INCLUDE the following information:\n\n1) A description of your firm\u001as experience including:\na. Firm\u001as legal name\nb. EIN Number\nc. the length of time your firm has been in existence and performing the services required under this RFP\nd. prior projects\ne. firms you\u001ave partnered with\nf. the value of the portion your firm worked on\n\n2) Whether your firm is pre-qualified with the SCA.\n\n3) The full contact information of the person to whom the RFP should be sent, including:\na. Title\nb. Phone number\nc. Email address\nd. Street address\n\nOnce the requested information is received, and upon approval from User Department, you may be invited to participate in this RFP.\n\nPlease be advised that the vendor response due date referenced in this advertisement does not constitute the RFP submission deadline. The RFP has not yet been published.",
+  "description_fetched_at": "2026-12-16T11:05:54.107Z",
+  "content_hash": "5193db2d8d96c6842c0f2108b121ab19b5e68dfae42ac9c6b0c8f76b98fe5688",
+  "first_seen_at": "2026-12-16T11:05:54.107Z",
+  "last_seen_at": "2026-12-16T11:05:54.107Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Human Services/Client Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

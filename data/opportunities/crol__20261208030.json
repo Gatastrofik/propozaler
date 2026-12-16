@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261208030",
+  "source": "crol",
+  "source_id": "20261208030",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261208030",
+  "title": "BLANKET ORDER FOR ESSENTIAL MORTUARY SUPPLIES",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Chief Medical Examiner",
+  "agency_path": "City of New York > Chief Medical Examiner",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-15",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-15",
+  "solicitation_number": "81627W0014001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": 1000000,
+  "contacts": [
+    {
+      "name": "Lisa Laylock",
+      "email": "llaylock@ocme.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": null,
+  "description_fetched_at": null,
+  "content_hash": "a62c80eef403ae9933c9bb11a48eaeace30d17ccc7c931c1677a5265193e5062",
+  "first_seen_at": "2026-12-16T11:05:54.107Z",
+  "last_seen_at": "2026-12-16T11:05:54.107Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

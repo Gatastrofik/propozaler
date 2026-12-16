@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261208015",
+  "source": "crol",
+  "source_id": "20261208015",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261208015",
+  "title": "DOC Processed Fresh and Frozen Foods (Halal) Class 2 (Blended)",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Citywide Administrative Services",
+  "agency_path": "City of New York > Citywide Administrative Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-15",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-15",
+  "solicitation_number": "85727B0016002",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "Competitive Sealed Bids",
+  "set_aside": null,
+  "estimated_value": 136220,
+  "contacts": [
+    {
+      "name": "Alla Gaydukova",
+      "email": "agaydukova@dcas.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "1-Year Requirements Contract ('RC') for Processed Fresh & Frozen Foods (HALAL). Class 2 for the Department of Correction ('DOC').",
+  "description_fetched_at": "2026-12-16T11:05:54.107Z",
+  "content_hash": "d74bb9d5edee5342b001afad7b8410e4b69883b8a2bfa2d5e619ba7f279a7e50",
+  "first_seen_at": "2026-12-16T11:05:54.107Z",
+  "last_seen_at": "2026-12-16T11:05:54.107Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

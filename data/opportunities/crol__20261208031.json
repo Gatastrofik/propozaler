@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261208031",
+  "source": "crol",
+  "source_id": "20261208031",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261208031",
+  "title": "DOC Shelf Stable Foods Class 6",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Citywide Administrative Services",
+  "agency_path": "City of New York > Citywide Administrative Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-15",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-15",
+  "solicitation_number": "85727B0017002",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "Competitive Sealed Bids",
+  "set_aside": null,
+  "estimated_value": 37750,
+  "contacts": [
+    {
+      "name": "Alla Gaydukova",
+      "email": "agaydukova@dcas.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "1-year RC for Shelf-Stable Foods for the City of New York. The sponsoring agency is Department of Correction (\u001aDOC\u001a).",
+  "description_fetched_at": "2026-12-16T11:05:54.107Z",
+  "content_hash": "8ca162b6d812132a5f330a3cbbae005f49d54f8166c285037d2d4880bd520cbc",
+  "first_seen_at": "2026-12-16T11:05:54.107Z",
+  "last_seen_at": "2026-12-16T11:05:54.107Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

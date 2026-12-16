@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261208007",
+  "source": "crol",
+  "source_id": "20261208007",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261208007",
+  "title": "Credible Messenger Mentorship Services for Youth in ACS Secure Detention Facilities",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Administration for Children's Services",
+  "agency_path": "City of New York > Administration for Children's Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-15",
+  "due_at": "2026-12-28T17:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-15",
+  "solicitation_number": "06827D0001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Human Services/Client Services",
+  "selection_method": "Demonstration Project",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Onajite onajite.edah@acs.nyc.gov",
+      "email": "onajite.edah@acs.nyc.gov",
+      "phone": "(212) 341-3518"
+    }
+  ],
+  "submit_to": "110 William Street, 18th Floor, New York, NY 10038",
+  "attachments": [],
+  "description_text": "The Administration for Children\u001as Services, intends to establish a demonstration project to implement and evaluate a credible messenger mentorship program for youth in ACS secure detention facilities, pursuant to Section 3-11(c) of the Procurement Policy Board Rules, with The Fortune Society Inc. The contract period is from April 1, 2027 through March 31, 2030. ACS is publishing this notice of intent for informational purposes.",
+  "description_fetched_at": "2026-12-16T11:05:54.107Z",
+  "content_hash": "5b493742d8b08892836fbfe28ac8486b864eb5fe95227661325d762c67cf3d81",
+  "first_seen_at": "2026-12-16T11:05:54.107Z",
+  "last_seen_at": "2026-12-16T11:05:54.107Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Human Services/Client Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261209026",
+  "source": "crol",
+  "source_id": "20261209026",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261209026",
+  "title": "Request For Proposals For Construction Management Services For Brooklyn Navy Yard Transportation & Open Space Upgrades",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "Brooklyn Navy Yard Development Corp.",
+  "agency_path": "City of New York > Brooklyn Navy Yard Development Corp.",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-16",
+  "due_at": "2027-02-05T12:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-16",
+  "solicitation_number": "000354",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Construction/Construction Services",
+  "selection_method": "Competitive Sealed Bids",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Alejandro Triana",
+      "email": "bid@bnydc.org",
+      "phone": "(718) 907-5900"
+    }
+  ],
+  "submit_to": "Building 77, 141 Flushing Avenue, Brooklyn, NY 11205",
+  "attachments": [],
+  "description_text": "The Brooklyn Navy Yard Development Corporation (\u001aBNYDC\u001a) is seeking proposals for Construction Management Services (Proposals\u001a) from entities (\u001aRespondents\u001a) interested in performing construction management services for the redevelopment of existing roadway and multimodal networks, intersections, stormwater reconstruction, electric vehicle (EV) and parking lots, and the development of a pedestrian plaza and open spaces throughout the Brooklyn Navy Yard (\u001athe Work\u001a).\n\nBNYDC website https://brooklynnavyyard.org/contract-opportunities",
+  "description_fetched_at": "2026-12-17T11:05:48.060Z",
+  "content_hash": "dc510f7b4ed6aae75c60c2f610b5cb416dc4581d17a790467059ee8b46b97284",
+  "first_seen_at": "2026-12-17T11:05:48.060Z",
+  "last_seen_at": "2026-12-17T11:05:48.060Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Construction/Construction Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

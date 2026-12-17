@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261208009",
+  "source": "crol",
+  "source_id": "20261208009",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261208009",
+  "title": "York College - ACB Laboratory Fume Hood Replacements",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "City University",
+  "agency_path": "City of New York > City University",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-16",
+  "due_at": "2027-01-21T23:59:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-16",
+  "solicitation_number": "YC-CUCF-23-26",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Construction/Construction Services",
+  "selection_method": "Competitive Sealed Bids",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Procurement Services",
+      "email": "proposals@cuny.edu",
+      "phone": "(646) 664-2700"
+    }
+  ],
+  "submit_to": ".",
+  "attachments": [],
+  "description_text": "For information on this Solicitation, please visit www.cuny.edu/cunybuilds.",
+  "description_fetched_at": "2026-12-17T11:05:48.060Z",
+  "content_hash": "fcf6962b14155f900e48e7cc27641709617066e706f6df2f3addfbccd97a0711",
+  "first_seen_at": "2026-12-17T11:05:48.060Z",
+  "last_seen_at": "2026-12-17T11:05:48.060Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Construction/Construction Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

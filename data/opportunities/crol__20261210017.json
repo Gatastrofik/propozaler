@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261210017",
+  "source": "crol",
+  "source_id": "20261210017",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261210017",
+  "title": "Golf Car Rental Services",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "Trust for Governors Island",
+  "agency_path": "City of New York > Trust for Governors Island",
+  "buyer_level": "authority",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-16",
+  "due_at": "2027-02-05T17:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-16",
+  "solicitation_number": "TGI-Ops-Golf Cart Re",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Request for Proposals",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Procurement Manager",
+      "email": "gbids@govisland.org",
+      "phone": "(212) 440-2200"
+    }
+  ],
+  "submit_to": "10 South Street, Slip 7, New York, NY 10004",
+  "attachments": [],
+  "description_text": "The Trust for Governors Island invites golf cart rental providers to submit proposals to provide golf car rental services to the Trust. The Trust seeks to enter into a contract for 3 years with two 1-year renewal options at the Trust\u001as discretion. The Trust for Governors Island invites golf cart rental providers to submit proposals to provide golf car rental services to the Trust. The Trust seeks to enter into a contract for 3 years with two 1-year renewal options at the Trust\u001as discretion.",
+  "description_fetched_at": "2026-12-17T11:05:48.060Z",
+  "content_hash": "dfd13ab6d49131679f898748aecf6aa3e85f913e3999b7392c891b31ec3972e4",
+  "first_seen_at": "2026-12-17T11:05:48.060Z",
+  "last_seen_at": "2026-12-17T11:05:48.060Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

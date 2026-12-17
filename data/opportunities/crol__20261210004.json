@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261210004",
+  "source": "crol",
+  "source_id": "20261210004",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261210004",
+  "title": "Bid 2600002 - Rollers, Asphalt - DOT - Class 4",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Citywide Administrative Services",
+  "agency_path": "City of New York > Citywide Administrative Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-16",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-16",
+  "solicitation_number": "85726B0029002",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "Competitive Sealed Bids",
+  "set_aside": null,
+  "estimated_value": 5247490,
+  "contacts": [
+    {
+      "name": "Christopher Likokas",
+      "email": "clikokas@dcas.nyc.gov",
+      "phone": "(212) 386-0424"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": null,
+  "description_fetched_at": null,
+  "content_hash": "0eaea2b8f9ee70d9dda429ad68912cba094d5310c44e26af2ae299104995deef",
+  "first_seen_at": "2026-12-17T11:05:48.060Z",
+  "last_seen_at": "2026-12-17T11:05:48.060Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

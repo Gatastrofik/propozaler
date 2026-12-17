@@ -1,0 +1,53 @@
+{
+  "id": "crol:20261209027",
+  "source": "crol",
+  "source_id": "20261209027",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261209027",
+  "title": "Temporary housing accommodations and social services to homeless families until viable housing alternatives become available",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Homeless Services",
+  "agency_path": "City of New York > Homeless Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-16",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-16",
+  "solicitation_number": "07122P0010004R001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Human Services/Client Services",
+  "selection_method": "Renewal",
+  "set_aside": null,
+  "estimated_value": 43375240,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "The Department of Homeless Services of the New York City Department of Social Services plans to renew one (1) contract with the contractor listed for the provision of shelter services for Homeless Families With Children.\n\nThe renewal term shall be as set forth below. Anyone having comments on the Contractor\u001as performance on the proposal renewal contract may contact Phuntsok Tsering via e-mail at ptsering@dhs.nyc.gov.\n\nSite: Glenwood Family Residence EPIN: 07122P0010004R001 Term: 7/1/2027 \u001a 6/30/2031",
+  "description_fetched_at": "2026-12-17T11:05:48.060Z",
+  "content_hash": "b22268646d5356905248592953f32e30ed9f314c573ffcb54b8850fff7ff132e",
+  "first_seen_at": "2026-12-17T11:05:48.060Z",
+  "last_seen_at": "2026-12-17T11:05:48.060Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Human Services/Client Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261210006",
+  "source": "crol",
+  "source_id": "20261210006",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261210006",
+  "title": "On call plumbing, sewer and sanitization services for NYCHA",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Youth and Community Development",
+  "agency_path": "City of New York > Youth and Community Development",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-16",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-16",
+  "solicitation_number": "26027W0005001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": 500000,
+  "contacts": [
+    {
+      "name": "Sophia Easy",
+      "email": "seasyclarke@dycd.nyc.gov",
+      "phone": "(646) 343-6327"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "The Department of Youth and Community Development (DYCD) is seeking an appropriately qualified Minority and Women-Owned Business Enterprises (MWBE) vendor who is a licensed plumbing company to provide on-call plumbing, sewer and sanitization services Citywide at various community centers within NYCHA facilities. There may be additional centers added throughout the term of the contract.",
+  "description_fetched_at": "2026-12-17T11:05:48.060Z",
+  "content_hash": "b3eed15c0de561fc8508e0081fe6f07443619667ad094307b6ed387138b0d635",
+  "first_seen_at": "2026-12-17T11:05:48.060Z",
+  "last_seen_at": "2026-12-17T11:05:48.060Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

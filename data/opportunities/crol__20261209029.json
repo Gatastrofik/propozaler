@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261209029",
+  "source": "crol",
+  "source_id": "20261209029",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261209029",
+  "title": "CONSTRUCTION MANAGEMENT SERVICES IN CONNECTION WITH CONTINGENT AND TEMPORARY STAFFING",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "School Construction Authority",
+  "agency_path": "City of New York > School Construction Authority",
+  "buyer_level": "authority",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-16",
+  "due_at": "2027-01-06T00:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-16",
+  "solicitation_number": "27-00039R",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Construction/Construction Services",
+  "selection_method": "Request for Proposals",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Diana Seoane Beiro",
+      "email": "dseoane@nycsca.org",
+      "phone": "(718) 752-5365"
+    }
+  ],
+  "submit_to": "25-01 Jackson Avenue, Long Island City, NY 11101",
+  "attachments": [],
+  "description_text": "This solicitation is to obtain services in connection with contingent and temporary staffing.\n\nThe SCA anticipates awarding up to 8 contracts to firms that are prequalified by the SCA at the time of contract award.\n\nTo request information regarding the RFP: Please E-MAIL dseoane@nycsca.org and rfp@nycsca.org for any inquiry regarding this RFP. Upon receipt of the requested information, your request will be forwarded to the User Department for review and consideration. Participation in the RFP process will be pending User Department approval.\n\nPlease put the 27-00039R as the subject of your email. If you are interested in participating in this RFP, please contact the SCA by December 30, 2026. Any requests received after this deadline will not be considered.\n\nIn your e-mail you MUST INCLUDE the following information:\n\n1) A description of your firm\u001as experience including:\n\n     a. Firm\u001as legal name\n\n    b. EIN Number\n\n    c. the length of time your firm has been in existence and performing the services required under this RFP\n\n    d. prior projects\n\n    e. firms you\u001ave partnered with\n\n    f. the value of the portion your firm worked on\n\n \n\n2) Whether your firm is pre-qualified with the SCA.\n\n \n\n3) The full contact information of the person to whom the RFP should be sent, including:\n\n     a. Title\n\n     b. Phone number\n\n     c. Email address\n\n     d. Street address\n\n \n\nOnce the requested information is received, and upon approval from User Department, you may be invited to participate in this RFP.\n\n \n\nPlease be advised that the vendor response due date referenced in this advertisement does not constitute the RFP submission deadline. The RFP has not yet been published.",
+  "description_fetched_at": "2026-12-17T11:05:48.060Z",
+  "content_hash": "9f5c6d83a7790aa9aebc0ee8dcb53ce91ed65113c51cf5f6ec7b1f9061ce5648",
+  "first_seen_at": "2026-12-17T11:05:48.060Z",
+  "last_seen_at": "2026-12-17T11:05:48.060Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Construction/Construction Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261214027",
+  "source": "crol",
+  "source_id": "20261214027",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261214027",
+  "title": "NYC Anti-Hate Campaign-Media",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "Mayor's Office of Criminal Justice",
+  "agency_path": "City of New York > Mayor's Office of Criminal Justice",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-16",
+  "due_at": "2026-12-23T17:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-16",
+  "solicitation_number": "12827Y0021",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Emonica Moye",
+      "email": "emoye@mocj.nyc.gov",
+      "phone": "(646) 483-6375"
+    }
+  ],
+  "submit_to": "1 Centre Street, 10th Floor, New York, NY 10007",
+  "attachments": [],
+  "description_text": "The NYC Office for the Prevention of Hate Crimes seeks to procure the services of a qualified professional vendor who will use data-informed strategies to make recommendations based on the campaign objectives and audience behavior and identity. The vendor will also establish KPI's and prepare a comprehensive media plan along with maximizing  the budget to negotiate and obtain quotes and proposals from media owners and publishers both traditional and non-traditional media and social media, securing the space, coordinate and confirm placement, and manage media purchasing.\n\nThis media campaign aims to bring New Yorkers together by directing them to a centralized resource hub where they can report hate crimes and bias incidents, access support, and learn how to intervene safely as bystanders. This hub would be hosted at a dedicated URL, such as nyc.gov/stophate.\n\nThe media campaign\u001as intended audience includes two primary groups: (1) individuals who may be targeted by hate crimes or bias incidents based on the protected characteristics outlined above, and (2) the broader New York City community, whose collective awareness, engagement, and action are essential to preventing hate and fostering a safer, more inclusive city.",
+  "description_fetched_at": "2026-12-17T11:05:48.060Z",
+  "content_hash": "c1695408d04d232c7ab0c16899fc98e60521305465a2d040372115a2cde4de0b",
+  "first_seen_at": "2026-12-17T11:05:48.060Z",
+  "last_seen_at": "2026-12-17T11:05:48.060Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

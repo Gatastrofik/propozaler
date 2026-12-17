@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261207031",
+  "source": "crol",
+  "source_id": "20261207031",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261207031",
+  "title": "NYC Anti-Hate Campaign \u001a Creative",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "Mayor's Office of Criminal Justice",
+  "agency_path": "City of New York > Mayor's Office of Criminal Justice",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-16",
+  "due_at": "2026-12-23T17:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-16",
+  "solicitation_number": "12827Y0020",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Emonica Moye",
+      "email": "emoye@mocj.nyc.gov",
+      "phone": "(646) 483-6375"
+    }
+  ],
+  "submit_to": "1 Centre Street, 10th Floor, New York, NY 10007",
+  "attachments": [],
+  "description_text": "The NYC Office for the Prevention of Hate Crimes seeks to procure the services of a qualified professional vendor to develop and execute a public awareness campaign.\n\nThis campaign aims to bring New Yorkers together by directing them to a centralized resource hub where they can report hate crimes and bias incidents, access support, and learn how to intervene safely as bystanders. This hub would be hosted at a dedicated URL, such as nyc.gov/stophate.\n\nThe campaign\u001as intended audience includes two primary groups: (1) individuals who may be targeted by hate crimes or bias incidents based on the protected characteristics outlined above, and (2) the broader New York City community, whose collective awareness, engagement, and action are essential to preventing hate and fostering a safer, more inclusive city.",
+  "description_fetched_at": "2026-12-17T11:05:48.060Z",
+  "content_hash": "bd5d9214a7c0a5e5f8e0a63a40384ed67172e11c7632a87cdac0c3e1e2067387",
+  "first_seen_at": "2026-12-17T11:05:48.060Z",
+  "last_seen_at": "2026-12-17T11:05:48.060Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

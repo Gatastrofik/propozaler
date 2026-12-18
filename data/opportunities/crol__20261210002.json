@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261210002",
+  "source": "crol",
+  "source_id": "20261210002",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261210002",
+  "title": "Notice of Intent to Renew: Non-Emergency Permanent Supportive Congregate Housing under NY/NY III",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Human Resources Administration",
+  "agency_path": "City of New York > Human Resources Administration",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-17",
+  "due_at": "2026-12-23T00:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-17",
+  "solicitation_number": "06918P8320KXLR002",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Human Services/Client Services",
+  "selection_method": "Renewal",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Esther Chan",
+      "email": "chanest@hra.nyc.gov",
+      "phone": "(929) 252-2615"
+    }
+  ],
+  "submit_to": "375 Pearl Street, New York, NY 10038",
+  "attachments": [],
+  "description_text": "The New York City Human Resources Administration, through its Office of HIV/AIDS Services Administration intends to renew with the contractor listed above for the Provision of NYNYIII Permanent Supportive Congregate Housing (33 units), one (1) contract.\n\nThe renewal term of the contract will be from October 1, 2027 through September 30, 2032. Anyone who has comments on the performance of the contractor, or the proposed renewal of the contract may contact Esther Chan at 929-252-2615. This Notice is for informational purposes only.\n\n \n\nLantern Community Services Inc.\n\n575 8th Avenue\n\n15th Floor\n\nNew York, New York 10018",
+  "description_fetched_at": "2026-12-18T11:06:11.292Z",
+  "content_hash": "e094e5680c06c37a4000441275ba1a429276bc02e1cb10074f96019b4d68efd5",
+  "first_seen_at": "2026-12-18T11:06:11.292Z",
+  "last_seen_at": "2026-12-18T11:06:11.292Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Human Services/Client Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

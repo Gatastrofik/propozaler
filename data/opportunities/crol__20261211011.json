@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261211011",
+  "source": "crol",
+  "source_id": "20261211011",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261211011",
+  "title": "FY27 Queens East IBSP NAE - Queens Chamber of Commerce",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Small Business Services",
+  "agency_path": "City of New York > Small Business Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-17",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-17",
+  "solicitation_number": "80126N0020001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Negotiated Acquisition",
+  "set_aside": null,
+  "estimated_value": 170000,
+  "contacts": [
+    {
+      "name": "Kelly Taylor",
+      "email": "ktaylor@sbs.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "Recognizing the importance of the industrial sector to New York City\u001as economy, the City created a program to deliver services to Industrial Businesses operating in the City\u001as Industrial Business Zones (\u001aIBZs\u001a).  Since inception in October 2006, the program has served thousands of Industrial Businesses. The NYC Department of Small Business Services ('Agency') will be extending the existing services for Industrial Business Services Provider (IBSP) in the borough of Queens. These services will reinforce the City\u001as efforts to support the industrial and manufacturing sector by responding to current and evolving needs while providing the conditions and resources to enable the sector to further grow and advance. \n\nThe negotiated acquisition extension will allow the agency adequate time to solicit a new RFP for this program and enable the current IBSP provider to continue to deliver a suite of business services not limited to boro-wide technical consultant services, accessing incentive programs, providing information regarding City, State and Federal programs, financing and accessing capital, navigating government, and identifying employee and workforce services. In addition to increasing awareness and access to available City programs. This is all part of the agency's and city's economic development mission.",
+  "description_fetched_at": "2026-12-18T11:06:11.292Z",
+  "content_hash": "2a18b78645d47e747eca7bf4d3698501ee6371c12826bbbb7182f314cd666f68",
+  "first_seen_at": "2026-12-18T11:06:11.292Z",
+  "last_seen_at": "2026-12-18T11:06:11.292Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

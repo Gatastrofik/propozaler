@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261104005",
+  "source": "crol",
+  "source_id": "20261104005",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261104005",
+  "title": "Information Technology and Other Consultant Services NAE",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Financial Information Services Agency",
+  "agency_path": "City of New York > Financial Information Services Agency",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-17",
+  "due_at": "2026-12-18T00:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-17",
+  "solicitation_number": "127FY2700023",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Negotiated Acquisition",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Erika Lerner",
+      "email": "elerner@fisa-opa.nyc.gov",
+      "phone": "(212) 857-1538"
+    }
+  ],
+  "submit_to": "5 Manhattan West, New York, NY 10001",
+  "attachments": [],
+  "description_text": "FISA-OPA intends to extend the Information Technology and Other Consultant Services contracts with the twenty-nine (29) existing vendors listed below through the Negotiated Acquisition Extension (NAE) process pursuant to Section 3-04(b)(2)(iii) of the New York City Procurement Policy Board (PPB) Rules.\n\nThere is a compelling need to extend these contracts to ensure FISA-OPA has continued access to qualified IT consultants with specialized skills and experience in one or more of the services classes (CLASS A: Custom Systems Development; Customization of Off-the-Shelf Systems and Products;  CLASS B: Infrastructure; CLASS C: Senior Management; CLASS E: IT Security; CLASS F: Security Planning and Assessment) to support, on an as-needed basis, the projects and ongoing operational requirements .  The extensions will allow FISA-OPA to continue obtaining these specialized consulting services through the existing contracts while the new Request for Proposals (RFP) process is completed.\n\nThe proposed extension period is eighteen (18) months, from July 1, 2027, through December 31, 2028.\n\n1.      22nd Century Technologies, Inc.\n\n2.      Accenture LLP\n\n3.      Apex Systems, LLC\n\n4.      Artech LLC\n\n5.      Axelon Services Corporation\n\n6.      Base One Technologies, Inc.\n\n7.      Deloitte & Touche LLP\n\n8.      Arctiq US Inc (formerly Dyntek Services, Inc.)  \n\n9.      Elegant Enterprise-Wide Solutions, Inc.\n\n10.  Experis US LLC\n\n11.  GCOM Software LLC\n\n12.  IIT Inc.\n\n13.  Janus Software Inc\n\n14.  Kforce, Inc.  \n\n15.  New York State Technology Enterprise Corporation\n\n16.  Presidio Networked Solutions Group, LLC\n\n17.  PruTech Solutions, Inc.\n\n18.  PSI International, Inc.\n\n19.  QED, Inc.\n\n20.  Rangam Consultants, Inc.\n\n21.  Securance, LLC\n\n22.  Spruce Technology, Inc.\n\n23.  SVAM International, Inc.\n\n24.  Orion Systems Integrators LLC  \n\n25.  The North Highland Company\n\n26.  Trigyn Technologies, Inc.\n\n27.  Unique Comp, Inc.\n\n28.  Universal Technologies, LLC\n\n29.  V Group Inc.\n\n \n\nThis notice is for informational purposes only.\n\nNegotiated Acquisition Extension",
+  "description_fetched_at": "2026-12-18T11:06:11.292Z",
+  "content_hash": "ff8f50822bcd38b5b63fb0bcf781de50e51cec9c7f38bc3ba220ebd516bae9eb",
+  "first_seen_at": "2026-12-18T11:06:11.292Z",
+  "last_seen_at": "2026-12-18T11:06:11.292Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 3,
+    "matched": [
+      "bonus:software:software",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "crol:20261210026",
+  "source": "crol",
+  "source_id": "20261210026",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261210026",
+  "title": "Lower Manhattan Business Solution Center Negotiated Acquisition Extension",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Small Business Services",
+  "agency_path": "City of New York > Small Business Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-17",
+  "due_at": "2026-12-27T05:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-17",
+  "solicitation_number": "80127N0013",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Negotiated Acquisition",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "The NYC Department of Small Business Services is entering into a Negotiated Acquisition Extension Contract with Next Street Financial LLC, to continue Business Solution Center services in LowerManhattan to reinforce the City\u001as efforts to support businesses of any size and at any stage, by responding to current and evolving needs while providing the conditions and resources to enable them to further grow and advance. The contract term will be from 7/1/2026 to 6/30/2027, in the amount of $705,276.00.\n\nThe negotiated acquisition extension will allow the agency adequate time to release a new solicitation for this program and enable the current BSC provider to continue to deliver a suite of business services while the Agency is developing the RFP, finalizing negotiations, and processing awards..\n\nVendors interested in responding to this or other future solicitations for these types of services should contact Marquelle Manns at procurementhelpdesk@sbs.nyc.gov.",
+  "description_fetched_at": "2026-12-18T11:06:11.292Z",
+  "content_hash": "207ce98809351b1bf42e5c5f2d8d866bad1a8937105f670844c85794feb301ae",
+  "first_seen_at": "2026-12-18T11:06:11.292Z",
+  "last_seen_at": "2026-12-18T11:06:11.292Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

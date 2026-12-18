@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261210031",
+  "source": "crol",
+  "source_id": "20261210031",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261210031",
+  "title": "Multimedia Editing Video and Radio DOC/ DCPI Unit",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Correction",
+  "agency_path": "City of New York > Correction",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-17",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-17",
+  "solicitation_number": "07227W0015001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": 29999,
+  "contacts": [
+    {
+      "name": "Angelica Palma",
+      "email": "angelica.palma@doc.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": null,
+  "description_fetched_at": null,
+  "content_hash": "96e4f152a4948b61bd101f02b572c936c4660f634db7a240a7cd765834797c70",
+  "first_seen_at": "2026-12-18T11:06:11.292Z",
+  "last_seen_at": "2026-12-18T11:06:11.292Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

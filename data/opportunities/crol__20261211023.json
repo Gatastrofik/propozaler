@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261211023",
+  "source": "crol",
+  "source_id": "20261211023",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261211023",
+  "title": "INVITATION FOR BIDS- CONCESSION FOR THE INSTALLATION, OPERATION, AND MAINTENANCE OF BEVERAGE AND SNACK VENDING MACHINES AT FACILITIES CITYWIDE",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "Administration for Children's Services",
+  "agency_path": "City of New York > Administration for Children's Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-18",
+  "due_at": "2027-01-26T17:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-18",
+  "solicitation_number": "068-26-ADM-0004",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Other",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Doron Pinchas",
+      "email": "doron.pinchas@acs.nyc.gov",
+      "phone": "(212) 341-3488"
+    }
+  ],
+  "submit_to": "110 William Street, New York, NY 10038",
+  "attachments": [],
+  "description_text": "The New York City Administration for Children\u001as Services (ACS) will accept bids for ONE (1) award for the above-referenced PIN via e-mail to the special mailbox VendingMachineConcession@acs.nyc.gov, at the date and time specified.\n\nACS is requesting concession bids for the installation, operation, and maintenance of approximately twenty-two (22) beverage and snack vending machines (\u001aVending Machines\u001a) at various Agency facilities throughout the five boroughs of the City. ACS is seeking bidders with a background in the vending machine industry to install, operate, and maintain the Vending Machines.\n\nACS is seeking a Concessionaire for one five-year term, with one five-year renewal option, exercisable at ACS\u001a sole discretion.  No longer term will be considered.  Bidders should be aware that as a concession bid, the resulting contract will be a revenue contract, and as such ACS will be basing the award on the highest guaranteed flat fee for the license term, which is thus the most favorable bid price.\n\n \n\nPRE-BID CONFERENCE DATE (OPTIONAL): Thursday, January 7, 2027 from 10:00am to 12:00pm, remotely via Webex.  Vendors wishing to attend the conference should use the following link:\n\nhttps://nycacs.webex.com/nycacs/j.php?MTID=m770a7747fef7a699ffea55f8dfd2a4e6\n\n(If Webex is not installed on your computer, you will receive a prompt to install or join from your browser upon following the link).  After following the link, vendors can access the Pre-Bid conference using the following meeting number and password:\n\nMeeting Number (Access Code): 2334 539 4344\n\n  Meeting Password: RWnnmp6Tr37\n\n \n\nBID DUE DATE (BID OPENING): Bids are due Tuesday, January 26, 2027 at 5:00pm.  A Bid Opening will be held remotely via Webex on Wednesday, January 27, 2027 at 3:00pm.  Vendors wishing to attend the bid opening should use the following link:\n\nhttps://nycacs.webex.com/nycacs/j.php?MTID=m4ebe7be3e1f7f01ce5ada0f018d503ab\n\n(If Webex is not installed on your computer, you will receive a prompt to install or join from your browser upon following the link).  After following the link, vendors can access the bid opening using the following meeting number and password:\n\nMeeting Number: 2338 219 5878\n\nMeeting Password: yJWhaJpF898\n\n \n\nOBTAINING THE SOLICITATION MATERIALS: Bid forms and specifications may be obtained in one of two ways:\n\n1.  From the ACS website, any time before the bid due date (recommended method). Prospective bidders must register at the ACS website to download the bid book.  Copy the following link into your browser to go to the appropriate page http://nyc.gov/html/acs/html/business/business.shtml. You will then be brought to the \u001aDoing Business with ACS\u001a page.  On that page, scroll to the bottom and then click \u001aGo to RFP Online\u001a under the \u001aACS Business Opportunities\u001a heading.  On the \u001aRFP Online\u001a page, click \u001aBids\u001a and you will be directed to the \u001aBids\u001a page where the Bid can be downloaded following registration with your company information. \n\n2.  E-mail:  In the event that you are unable to download this bid, you may request that ACS send you the bid package via e-mail. All e-mail requests should be addressed to VendingMachineConcession@acs.nyc.gov. Please include the PIN above and type of service in the subject line. Also, type the name of the vendor, including company name, complete address, name of contact person, phone and e-mail address into the body of the e-mail.\n\n \n\nBid Inquiries may also be made to the dedicated mailbox VendingMachineConcession@acs.nyc.gov\n\nBid results may be obtained by e-mailing Doron.Pinchas@acs.nyc.gov no earlier than 2:00 P.M. of the day after the bid opening. Please refer to the above listed PIN.",
+  "description_fetched_at": "2026-12-19T11:05:48.709Z",
+  "content_hash": "b66e7a5f661645a4df08538f84189034913e11da8f290e52a0910e1b407d32c8",
+  "first_seen_at": "2026-12-19T11:05:48.709Z",
+  "last_seen_at": "2026-12-19T11:05:48.709Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 3,
+    "matched": [
+      "bonus:software:license",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

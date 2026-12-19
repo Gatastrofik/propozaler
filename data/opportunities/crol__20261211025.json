@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261211025",
+  "source": "crol",
+  "source_id": "20261211025",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261211025",
+  "title": "Glazier Window and Related Services",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Youth and Community Development",
+  "agency_path": "City of New York > Youth and Community Development",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-18",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-18",
+  "solicitation_number": "26026W0031001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Construction Related Services",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": 200000,
+  "contacts": [
+    {
+      "name": "Sophia Easy",
+      "email": "seasyclarke@dycd.nyc.gov",
+      "phone": "(646) 343-6327"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "This solicitation is being made pursuant to the M/WBE Noncompetitive Small Purchase Method, Section 3-08 of the New York City Procurement Policy Board (PPB) Rules, this procurement is exclusively for the City Certified Minority and Woman Owned Business (M/WBEs). Contracts awarded under this method may not exceed $1,500,000, inclusive of any and all change orders, overruns, amendments, renewals and extensions. Through this solicitation, Department of Youth and Community Development (DYCD) is seeking an appropriately licensed and qualified Minority and Women-Owned Business Enterprises (MWBE) vendor to provide ongoing glazier window, door, and roofing products and related services to various community centers within NYCHA facilities and DYCD other Community Centers throughout the five boroughs of New York City. Community Centers listed in Attachments 1 are subject to change at any time during the life of the contract term. DYCD reserves the right to add and or omit sites during the life of this contract.",
+  "description_fetched_at": "2026-12-19T11:05:48.709Z",
+  "content_hash": "da8281cf45cac73737250e5f3c34a64dfca60005150693959df1a3c1e038ab77",
+  "first_seen_at": "2026-12-19T11:05:48.709Z",
+  "last_seen_at": "2026-12-19T11:05:48.709Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Construction Related Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

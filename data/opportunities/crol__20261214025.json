@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261214025",
+  "source": "crol",
+  "source_id": "20261214025",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261214025",
+  "title": "Cornerstone LMS and Services",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Transportation",
+  "agency_path": "City of New York > Transportation",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-21",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-21",
+  "solicitation_number": "84127W0032001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": 80000,
+  "contacts": [
+    {
+      "name": "Irina Yanovskaya",
+      "email": "iyanovskaya@dot.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": null,
+  "description_fetched_at": null,
+  "content_hash": "a68377f03d9f6659367576c7e936fec9bb20f2f4a84f6a2e0546e8ecc88ae7fa",
+  "first_seen_at": "2026-12-22T11:05:41.995Z",
+  "last_seen_at": "2026-12-22T11:05:41.995Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

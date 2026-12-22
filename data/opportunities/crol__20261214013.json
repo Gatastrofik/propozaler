@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261214013",
+  "source": "crol",
+  "source_id": "20261214013",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261214013",
+  "title": "Public Equity Fund of Fund/Emerging Managers Investment Management Agreement",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Comptroller",
+  "agency_path": "City of New York > Comptroller",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-21",
+  "due_at": "2026-12-30T23:59:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-21",
+  "solicitation_number": "015-168-188-04 EM NA",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods and Services",
+  "selection_method": "Negotiated Acquisition",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Aya Guriel-Leitman",
+      "email": "aguriel@comptroller.nyc.gov",
+      "phone": "(212) 669-2756"
+    }
+  ],
+  "submit_to": "1 Centre Street, 8th Floor, New York, NY 10007",
+  "attachments": [],
+  "description_text": "In accordance with Section 3-04(b)(2)(iii) of the New York City Procurement Policy Board Rules, the New York City Comptroller Office (the \u001aComptroller\u001as Office\u001a), acting on behalf of the New York City Retirement Systems, is seeking to extend the Public Equity Fund of Fund/Emerging Managers Investment Management Agreement with Legato Capital Management, LLC for two (2) years, from April 1, 2027 to March 31, 2029. The firm is a fiduciary and provides investment management services.\n\nPlease be advised that this advertisement is for informational purposes only. If you wish to contact the Comptroller\u001as Office for additional information, please contact Aya Guriel-Leitman via email at aguriel@comptroller.nyc.gov.",
+  "description_fetched_at": "2026-12-22T11:05:41.995Z",
+  "content_hash": "57f7b415bcc939fff00aae8e9218090603ced4fe574b10a751741a07401fcd73",
+  "first_seen_at": "2026-12-22T11:05:41.995Z",
+  "last_seen_at": "2026-12-22T11:05:41.995Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

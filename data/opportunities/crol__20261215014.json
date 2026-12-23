@@ -1,0 +1,53 @@
+{
+  "id": "crol:20261215014",
+  "source": "crol",
+  "source_id": "20261215014",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261215014",
+  "title": "07227B0001-Fencing and Related Concrete/Asphalt/ Electrical Construction",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "Correction",
+  "agency_path": "City of New York > Correction",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-22",
+  "due_at": "2027-01-22T11:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-22",
+  "solicitation_number": "07227B0001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Construction/Construction Services",
+  "selection_method": "Competitive Sealed Bids",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "The New York City Department of Correction seeks a vendor to provide fencing and related concrete/asphalt/electrical construction services to complete the installation as required on an as needed basis throughout. This Competitive Sealed Bid (\u001aRFx) is being released through PASSPort, New York City\u001as online procurement portal. Responses to this RFx should be submitted via PASSPort. To access the solicitation, vendors should visit the PASSPort Public Portal at https://cityshare.nycnet/content/buywise/pages/passport and click on the Procurement Navigator. This will take you to the Public Portal of all procurements in the PASSPort system. To quickly locate the RFx, insert the EPIN 07227B0001 into the Keywords search field. If you need assistance submitting a response, please contact the Mayor's Office of Contracts (MOCS helpdesk) at https://mocssupport.atlassian.net/servicedesk/customer/portal/8 PRE-BID MEETING INFORMATION Tuesday, January 5, 2027 11:00 AM - 12:00 PM Join on your computer, mobile app or room device https://teams.microsoft.com/meet/2378768658895801?p=0RN7REjWO2QlPJH8mq Meeting ID: 237 876 865 889 580 1 Passcode: Km2X259v Or call in (audio only) +1 646-893-7101,,533295780# United States, New York City Phone conference ID: 533 295 780# A site visit wil be held on Wednesday, January 6, 2027 11:00 AM. BID OPENING INFORMATION BID OPENING: Wednesday, January 22, 2027 11:30 AM Join on your computer, mobile app or room device https://teams.microsoft.com/meet/2677253815190905?p=ZkCi38AqvZO5Fsqm8i Meeting ID: 267 725 381 519 090 5 Passcode: Jd3TP66B Or call in (audio only) +1 646-893-7101,,889301666# United States, New York City.\n\nBid opening Location - Virtual.",
+  "description_fetched_at": "2026-12-23T11:05:45.139Z",
+  "content_hash": "3cae5f0ffe79952fe46e335ce9049645a74f5ae3162157e51a981f86bf398ba7",
+  "first_seen_at": "2026-12-23T11:05:45.139Z",
+  "last_seen_at": "2026-12-23T11:05:45.139Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Construction/Construction Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

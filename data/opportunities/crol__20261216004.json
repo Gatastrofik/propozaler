@@ -1,0 +1,53 @@
+{
+  "id": "crol:20261216004",
+  "source": "crol",
+  "source_id": "20261216004",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261216004",
+  "title": "FY'27 TT Software",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Financial Information Services Agency",
+  "agency_path": "City of New York > Financial Information Services Agency",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-22",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-22",
+  "solicitation_number": "127FY2700041",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods and Services",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": 29100,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "FISA-OPA conducted a PASSPort inquiry on December 4, 2026, which indicated no cautions or liens associated with CompCiti. Additionally, on December 4, 2026. FISA-OPA completed a Dun & Bradstreet comprehensive report, which revealed no adverse information.\n\nCompCiti received a Dun & Bradstreet Viability Score of 2, indicating a low overall risk profile and a low likelihood of delinquency over the next twelve months. The company also received a D&B Failure Score of 97, reflecting a low probability of business failure.\n\nFISA-OPA requested pricing from the following M/WBEs for the purchase of TT Software. Below are their submissions and reasons for not responding to the RFQ:\n\n1. 4TechSolution - $29,760.15\n2. Compulink - $29,264.16\n3. Empire Electronics - $29,878.00\n4. CompCiti- $29,100.00\n5. Abraham Consulting - $29,278.32\n6. Kambrian - $29,193.30\n7. MJM Systems \u001a \u001aSince this one requires a TT Software authorized reseller, Melillo will not be able to submit a quote for the renewal. We appreciate you including us and would welcome the chance to quote on future FISA-OPA requests, especially anything in the OpenText, Dell, or HPE space\u001a.\n\nCompCiti submitted the lowest-priced bid. Accordingly, FISA-OPA has determined that the bid is fair and reasonable. FISA-OPA also has prior experience working with CompCiti and remains satisfied with its performance. Based on this history of satisfactory performance and the results of the integrity review, FISA-OPA concludes that CompCiti possesses the requisite integrity and responsibility to perform this contract.",
+  "description_fetched_at": "2026-12-23T11:05:45.139Z",
+  "content_hash": "0da8e9ac757600b69c70218a8fd600cf4946f28d686b91dcffd3e414e685eaf3",
+  "first_seen_at": "2026-12-23T11:05:45.139Z",
+  "last_seen_at": "2026-12-23T11:05:45.139Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 3,
+    "matched": [
+      "bonus:software:software",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

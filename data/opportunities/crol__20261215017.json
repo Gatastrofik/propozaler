@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261215017",
+  "source": "crol",
+  "source_id": "20261215017",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261215017",
+  "title": "SMD_PS_RFP_528413 Insurance Brokerage Services",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "Housing Authority",
+  "agency_path": "City of New York > Housing Authority",
+  "buyer_level": "authority",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-22",
+  "due_at": "2027-01-28T14:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-22",
+  "solicitation_number": "528413",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Competitive Sealed Bids",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Kevin Chong",
+      "email": "kevin.chong@nycha.nyc.gov",
+      "phone": "(212) 306-8816"
+    }
+  ],
+  "submit_to": "90 Church Street, 6th Floor, New York, NY 10007",
+  "attachments": [],
+  "description_text": "NYCHA, by issuing this RFP 528413, seeks proposals (\u001aProposals\u001a) from qualified firms (the \u001aProposers\u001a) to provide NYCHA with Insurance Brokerage Services, as detailed more fully within Section II of this RFP (collectively, the \u001aServices\u001a).\n\nNYCHA intends to enter into one (1) agreement (the \u001aAgreement\u001a) with the selected Proposer (the \u001aSelected Proposer\u001a or the \u001aConsultant\u001a) to provide the Services.\n\nA non-mandatory Proposers\u001a conference (\u001aProposers\u001a Conference\u001a) will be hosted online via Microsoft Teams on January 5, 2027, at 10:00 AM. \n\nTo participate in the Pre-Bid Conference, please follow the instructions below:\n\n Option 1: Copy and paste the below into your browser.\n\nhttps://teams.microsoft.com/meet/2678162724780906?p=c4Uk3iSRtEH1eXgkI4\n\nMeeting ID: 267 816 272 478 090 6\n\nPasscode: kB32aF3R\n\n \n\nOption 2: call in (audio only)\n\n+1 646-838-1534,,739572348#\n\nPhone Conference ID: 739 572 348#\n\n \n\nOption 3: Access the document \u001aTEAMS Meeting Link RFP 521165\u001a and click on the embedded link to join.\n\n \n\nRFP Question Deadline: 1/8/2027 at 2:00 P.M.\n\nOnly questions regarding this RFP submitted to professionalservices.procurement@nycha.nyc.gov (INCLUDE RFP NUMBER IN SUBJECT LINE) prior to Question Deadline will be accepted.\n\nQuestion and Answer Release Date: 1/15/2027\n\nProposal Submission Deadline: 1/28/2027 at 2:00 P.M.\n\n \n\nProposals must be successfully submitted into iSupplier in final form no later than 2 p.m. on January 28, 2027 (the \u001aProposal Submission Deadline\u001a).  Proposals which are saved in iSupplier as a \u001adraft\u001a but not successfully submitted will not be considered.  Proposers should refer to Section IV(2) of this RFP for details on Proposal submission requirements.\n\nIt is the Proposers sole responsibility to complete and submit its proposal via iSupplier to the corresponding RFP prior to the RFP Bid Submission Deadline. NYCHA is not responsible for delays caused by technical difficulty or caused by any other occurrence. Only electronic bids submitted online via iSupplier will be accepted. For assistance regarding iSupplier please email NYCHA Procurement at procurement@nycha.nyc.gov.\n\n \n\nNYCHA will NOT accept hardcopy, emailed, faxed or mailed Proposals. \n\n \n\nPlease note that if NYCHA receives no responses to this RFP, the bid submission deadline shall automatically extended for seven (7) days. This does not limit NYCHA's right to extend the bid deadline for any other reason.\n\n \n\nThe anticipated award date of the Agreement to the Selected Proposer is on or about May 2027.\n\nInterested vendors are invited to obtain a copy of the opportunity at NYCHA\u001as website by going to http://www.nyc.gov/nychabusiness. On the left side, click on \u001aiSupplier Vendor Registration/Login\u001a link. (1) If you have an iSupplier account, then click on the \u001a Login for registered vendors\u001a link and sign into your iSupplier account. (2) If you do not have an iSupplier account you can request an account by clicking on \u001aNew suppliers register in iSupplier\u001a to apply for log-in credentials. Once you have accessed your iSupplier account, log into your account, then choose under the Oracle Financials home page, the menu option \u001aSourcing Supplier\u001a, then choose \u001aSourcing\u001a, then choose Sourcing Homepage\u001a; and conduct a search in the \u001aSearch Open Negotiations\u001a box for RFP Number 528413. Note: NYCHA only accepts electronic bids submitted online via iSupplier. Paper bids will not be accepted or considered. Please contact NYCHA Procurement at construction.procurement@nycha.nyc.gov for assistance.",
+  "description_fetched_at": "2026-12-23T11:05:45.139Z",
+  "content_hash": "c88ec1d21543f4e564de232f4dc6f0200ad7d7a2b774981c85adfbb82fa06005",
+  "first_seen_at": "2026-12-23T11:05:45.139Z",
+  "last_seen_at": "2026-12-23T11:05:45.139Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

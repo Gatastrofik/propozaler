@@ -1,0 +1,52 @@
+{
+  "id": "crol:20261216019",
+  "source": "crol",
+  "source_id": "20261216019",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261216019",
+  "title": "DOC-Meats, Poultry, Fish (GP) Class 5 Tilapia",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Citywide Administrative Services",
+  "agency_path": "City of New York > Citywide Administrative Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-23",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-23",
+  "solicitation_number": "85727B00011004",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "Competitive Sealed Bids",
+  "set_aside": null,
+  "estimated_value": 174400,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": null,
+  "description_fetched_at": null,
+  "content_hash": "259f648a177321626900081c7a124f8f7d382c3b0f978094af7106cce004ed9e",
+  "first_seen_at": "2026-12-24T11:05:52.370Z",
+  "last_seen_at": "2026-12-24T11:05:52.370Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

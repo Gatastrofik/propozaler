@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261209009",
+  "source": "crol",
+  "source_id": "20261209009",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261209009",
+  "title": "Elevator Maintenance Services",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "NYC Health + Hospitals",
+  "agency_path": "City of New York > NYC Health + Hospitals",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-23",
+  "due_at": "2027-02-24T17:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-23",
+  "solicitation_number": "2887",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Request for Proposals",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Bennett Mahler",
+      "email": "rfp_contacts@nychhc.org",
+      "phone": "(646) 815-3433"
+    }
+  ],
+  "submit_to": "50 Water Street, 5th Floor, New York, NY 10004",
+  "attachments": [],
+  "description_text": "The purpose of this RFP is to establish one or multiple contract(s) with (a) qualified Elevator Maintenance and Repair vendor(s) to provide labor and materials required for maintenance, repairs and code compliance (cat1 and cat 5 inspections) as required on all existing elevators within buildings operated by New York City Health and Hospitals Corporation. NYC Health + Hospitals anticipates awarding multiple awards across multiple vendors, by facility, group of facilities, or borough, and reserves the right to cap or limit the maximum number of facilities, elevators, and/or boroughs awarded to any single vendor based on operational capacity, geographic proximity, logistics, vendor proposals, and risk mitigation.\n\nThe scope of work for this contract will include:\nPreventative maintenance services and repairs on 360+ elevators and escalators System-Wide\n24/7 emergency service and repairs\nDedicated diagnostics and testing team",
+  "description_fetched_at": "2026-12-24T11:05:52.370Z",
+  "content_hash": "641f4b1ada854d603ef88acd64d6a39ab1298d677c80b6d05c314dbd45a20c89",
+  "first_seen_at": "2026-12-24T11:05:52.370Z",
+  "last_seen_at": "2026-12-24T11:05:52.370Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261217004",
+  "source": "crol",
+  "source_id": "20261217004",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261217004",
+  "title": "RFP DEFENSIVE DRIVING",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Citywide Administrative Services",
+  "agency_path": "City of New York > Citywide Administrative Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-23",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-23",
+  "solicitation_number": "85625P0002001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Competitive Sealed Proposals",
+  "set_aside": null,
+  "estimated_value": 632250,
+  "contacts": [
+    {
+      "name": "Justine Woo",
+      "email": "juwoo@dcas.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "To provide online and in-person DMV-approved motor vehicle collision prevention courses to New York City employees and employees of other entities seeking this training through DCAS.\n\nDCAS is utilizing RFP for this solicitation. It is in the best interest of the City for goods or standard services to be awarded on the basis of best final offers to the City by optimizing quality, cost, and efficiency.",
+  "description_fetched_at": "2026-12-24T11:05:52.370Z",
+  "content_hash": "d014f13be4c84098c2f391e4950161fab6a9e1b5a333278259948ed7ccdc3aa5",
+  "first_seen_at": "2026-12-24T11:05:52.370Z",
+  "last_seen_at": "2026-12-24T11:05:52.370Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

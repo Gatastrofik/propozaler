@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261217023",
+  "source": "crol",
+  "source_id": "20261217023",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261217023",
+  "title": "CO296RF-Queens Criminal Courthouse Facade and Roof Restoration - SI",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Design and Construction",
+  "agency_path": "City of New York > Design and Construction",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-24",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-24",
+  "solicitation_number": "85027W0012001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Construction Related Services",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": 321123,
+  "contacts": [
+    {
+      "name": "Jose Negron",
+      "email": "negronjo@ddc.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "The purpose of this project is to restore all the facades and roofs to safe conditions in compliance with the Local Law 11/98 façade inspection safety program. Currently, the building is in a state of disrepair. The entire roof has aged poorly and needs to be replaced, work includes roofing system, roofing membrane, roof drains, broken and non-code compliant roof railings, reconstructing and repointing a large section of masonry roof parapets and associated roof flashing, securing loose parapet stone coping, and repointing parapets in order to provide a watertight envelope capable of withstanding the elements for years to come. Mechanical equipment on the roof has deteriorated and needs to be either restored or replaced. The façade is deteriorated, stone panels must be replaced, stabilized, and reinforced, and the building needs to be waterproofed. The facades are comprised of limestone panels, brick, and curtain wall. Bulkhead on the main roof will be restored, including structural steel; doors and windows will be replaced. In addition, work includes some restoration of windows and adjunct openings.",
+  "description_fetched_at": "2026-12-25T11:05:40.607Z",
+  "content_hash": "13fb56669dd47bc246321b0e7944d4d38528148ea41a884ac5482979326db929",
+  "first_seen_at": "2026-12-25T11:05:40.607Z",
+  "last_seen_at": "2026-12-25T11:05:40.607Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Construction Related Services",
+      "exclude:title:roof",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

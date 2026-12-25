@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261216030",
+  "source": "crol",
+  "source_id": "20261216030",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261216030",
+  "title": "CUNY School of Law - Space Reconfiguration of 1st & 2nd Floors",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "City University",
+  "agency_path": "City of New York > City University",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-24",
+  "due_at": "2027-01-25T23:59:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-24",
+  "solicitation_number": "CL-CUCF-24-26",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Construction/Construction Services",
+  "selection_method": "Competitive Sealed Bids",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Procurement Services",
+      "email": "proposals@cuny.edu",
+      "phone": "(646) 664-2700"
+    }
+  ],
+  "submit_to": ".",
+  "attachments": [],
+  "description_text": "For more information on the Solicitation, please visit www.cuny.edu/cunybuilds.",
+  "description_fetched_at": "2026-12-25T11:05:40.607Z",
+  "content_hash": "0a162b221600288e6fec45fb20ce1e3a8cd8a3c2222892c93d094e1eb141370a",
+  "first_seen_at": "2026-12-25T11:05:40.607Z",
+  "last_seen_at": "2026-12-25T11:05:40.607Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Construction/Construction Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

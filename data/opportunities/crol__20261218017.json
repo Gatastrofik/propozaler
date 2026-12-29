@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261218017",
+  "source": "crol",
+  "source_id": "20261218017",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261218017",
+  "title": "OpenText Exstream Maintenance",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Finance",
+  "agency_path": "City of New York > Finance",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-28",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-28",
+  "solicitation_number": "83627W0012001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": 119167,
+  "contacts": [
+    {
+      "name": "Deon Rampersaud",
+      "email": "rampersaudd@finance.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": null,
+  "description_fetched_at": null,
+  "content_hash": "bd0467514d8ea9f55071f1ac6a83d8e4d5168136c3958fe1b8a0c545dfaa3140",
+  "first_seen_at": "2026-12-29T11:05:49.718Z",
+  "last_seen_at": "2026-12-29T11:05:49.718Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

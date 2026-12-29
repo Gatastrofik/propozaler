@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261218003",
+  "source": "crol",
+  "source_id": "20261218003",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261218003",
+  "title": "We Speak NYC (WSNYC) RFI",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "Dept. of Social Svcs/Human Resources Administration",
+  "agency_path": "City of New York > Dept. of Social Svcs/Human Resources Administration",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-28",
+  "due_at": "2027-01-15T14:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-28",
+  "solicitation_number": "06927Y0485",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Request for Information",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Valentina Michelotti",
+      "email": "rfi_moia@moia.nyc.gov",
+      "phone": "(929) 221-0000"
+    }
+  ],
+  "submit_to": "150 Greenwich Street, New York, NY 10007",
+  "attachments": [],
+  "description_text": "We Speak NYC (WSNYC), a program of the Mayor\u001as Office of Immigrant Affairs (MOIA), seeks to enhance its English as a Second or Other Language (ESOL) programming and NYC resource and service access by exploring the gaps in ESOL service provision and the ways in which the We Speak NYC program might act as: (1) an introductory option for organizations looking to offer ESOL programming, or (2) a differentiated class option within an existing ESOL repertoire for lower-proficiency or less consistent learners, or (3) a temporary holdover for long ESOL waitlists.\n\nThis publication serves as a concept paper outlining HRA\u001as proposed enhanced service model for qualified not-for-profit organizations interested in providing community guardianship services.\n\nThis notice is issued for planning purposes only and does not constitute a solicitation for proposals, a promise to issue a Request for Proposals (RFP), or a commitment to award a contract.\n\nThrough this Request for Information (RFI) MOIA seeks to engage qualified providers and community stakeholders in strengthening the We Speak NYC Program. MOIA looks forward to collaboration in advancing a program that will provide greater accessibility to ESOL programming.\n\nFeedback obtained from this RFI will inform an upcoming Request for Proposals (RFP) / RFx with an anticipated term of July 1, 2027 to June 30, 2030.\n\n \n\nResponses and/or feedback to this document should include:\n\nRespondents to the RFI are requested to include a response to the following questions:\n\n 1. Please identify yourself and/or your organization and provide information on your expertise and the services you offer.\n 2. What is your experience with ESOL, adult basic education, or adult literacy programming?\n 3. In your experience, what are the biggest barriers to learner recruitment/participation in ESOL programming? How has this changed over time (if at all)?\n 4. What features should be included in a program aimed at supporting lower-proficiency or high-needs ELLs?\n 5. How do the performance outcomes of existing programs and funding fail to support or limit potential ELL engagement? Alternatively, how do they support it?\n\nComments Submission\n\nPlease submit all comments to this RFI via email no later than January 15th, 2027 using this format:\n\nTo: RFI_MOIA@moia.nyc.gov\n\nSubject: \u001aWe Speak NYC RFI\u001a \u001a Your Organization\u001as Name\u001a",
+  "description_fetched_at": "2026-12-29T11:05:49.718Z",
+  "content_hash": "5fcf45aafae8c8f0b4f81bcbc8a03c98a621af99ade151e3b4e2a3bc3b29b885",
+  "first_seen_at": "2026-12-29T11:05:49.718Z",
+  "last_seen_at": "2026-12-29T11:05:49.718Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

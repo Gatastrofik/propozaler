@@ -1,0 +1,52 @@
+{
+  "id": "crol:20261221011",
+  "source": "crol",
+  "source_id": "20261221011",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261221011",
+  "title": "OPO Consultant-Six Month Sole Source",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Dept. of Social Svcs/Human Resources Administration",
+  "agency_path": "City of New York > Dept. of Social Svcs/Human Resources Administration",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-28",
+  "due_at": "2027-01-08T15:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-28",
+  "solicitation_number": "06927Y0484",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Request for Information",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "Pursuant to Section 3-05 of the PPB Rules, Department of Social Services/Office of Police Operations intends to enter into 6-month sole source contract with George Sheinkopf as OPO\u001as consultant for the period from 1/1/2027 to 6/30/2027 to keep OPO's operations running while the Assistant Deputy Commissioner position is vacant, and make the handoff to the new ADC smooth, then train that person.\nAny firm or organization which believes they can also provide this service is invited to respond to the RFI 06927Y0484-OPO Consultant-Six Month Sole Source\u001a on PASSPort. If you have any questions, please email, \u001aACCOContractPlanning@dss.nyc.gov\u001a, with the subject line \u001a06927Y0484-OPO Consultant-Six Month Sole Source\u001a. Please indicate your interest by responding to the RFI EPIN: 06927Y0484, in PASSPort, no later than January 5, 2027 3:00 P.M.",
+  "description_fetched_at": "2026-12-29T11:05:49.718Z",
+  "content_hash": "f109d22132f975bde28265116a37e5842a74301d13c23aca3bf2673422c8ccfa",
+  "first_seen_at": "2026-12-29T11:05:49.718Z",
+  "last_seen_at": "2026-12-29T11:05:49.718Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

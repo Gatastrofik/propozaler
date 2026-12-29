@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261217008",
+  "source": "crol",
+  "source_id": "20261217008",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261217008",
+  "title": "27-00050R - ERC IEH Services in Connection with Hazardous Material Environmental Consulting",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "School Construction Authority",
+  "agency_path": "City of New York > School Construction Authority",
+  "buyer_level": "authority",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-28",
+  "due_at": "2027-01-04T12:30:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-28",
+  "solicitation_number": "27-00050R",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Request for Proposals",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Diana Seoane Beiro",
+      "email": "dseoane@nycsca.org",
+      "phone": "(718) 752-5365"
+    }
+  ],
+  "submit_to": "25-01 Jackson Avenue, Long Island City, NY 11101",
+  "attachments": [],
+  "description_text": "To obtain services in connection with hazardous material environmental consulting. The SCA anticipates awarding up to 5 contracts to firms that are prequalified by the SCA at the time of contract award. To assist you with your request, the following is a brief summary of services that will be required:\n\nGeneral Information/Brief Summary:\n\nThe firms selected under this RFP will provide the SCA with services in connection with emergency jobs and numerous Hazmat related projects. Services will include but are not limited to site assessments for site acquisition, soil and ground water investigations, underground storage tank testing and removal, and soil and ground water remediation design, installation operation and maintenance.\n\nTo request information regarding the RFP:\n\nPlease E-MAIL to dseoane@nycsca.or and rfp@nycsca.org for any inquiry regarding this RFP. Upon receipt of the requested information, your request will be forwarded to the User Department for review and consideration. Participation in the RFP process will be pending User Department approval. Please include 27-00050R as the subject of your email. If you are interested in participating in this RFP, please contact the SCA by January 4, 2027. Any requests received after this deadline will not be considered.\n\n \n\nIn your e-mail you MUST INCLUDE the following information:\n\n 1. A description of your firm\u001as experience including:\n    1. Firm\u001as legal name;\n    2. EIN Number;\n    3. the length of time your firm has been in existence and performing the services required under this RFP;\n    4. prior projects;\n    5. firms you\u001ave partnered with; and\n    6. the value of the portion your firm worked on.\n\n \n\n 2. Whether your firm is pre-qualified with the SCA.\n\n \n\n 3. The full contact information of the person to whom the RFP should be sent, including:\n    1. Title;\n    2. Phone number;\n    3. Email address and\n    4. Street address. \n\nOnce the requested information is received, and upon approval from User Department, you may be invited to participate in this RFP.\n\nPlease be advised that the vendor response due date referenced in this advertisement does not constitute the RFP submission deadline. The RFP has not yet been published.",
+  "description_fetched_at": "2026-12-29T11:05:49.718Z",
+  "content_hash": "11570e32b872cb1fda26a7e7e3401a23d9b3eef99e95a0ae9762d70a232bf27d",
+  "first_seen_at": "2026-12-29T11:05:49.718Z",
+  "last_seen_at": "2026-12-29T11:05:49.718Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261218013",
+  "source": "crol",
+  "source_id": "20261218013",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261218013",
+  "title": "Design Build Recon of E 183rd & 188th St Bridges over MNRR Harlem Line",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "Transportation",
+  "agency_path": "City of New York > Transportation",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-28",
+  "due_at": "2027-01-11T14:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-28",
+  "solicitation_number": "84127Y0913",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Request for Information",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Nicomedis Horton",
+      "email": "db-183rd188thbridges@dot.nyc.gov",
+      "phone": "(212) 839-8974"
+    }
+  ],
+  "submit_to": "55 Water Street, 8th Floor, New York, NY 10041",
+  "attachments": [],
+  "description_text": "The New York City Department of Transportation (NYCDOT) is soliciting Letters of Interest (LOI) from companies interested in providing Design-Build services for the Reconstruction of the East 183rd Street Bridge and East 188th Street Bridge Over Metro-North Railroad Harlem Line Project (the \u001aProject\u001a). NYCDOT previously issued a Request for Letters of Interest (RLOI) for the Project on February 26, 2024. This notice provides updated Project and procurement information and invites current expressions of interest in advance of the Request for Qualifications (RFQ), which NYCDOT anticipates issuing in February 2027. The main objective of the Project is to eliminate the structural deficiencies of the East 183rd Street Bridge and East 188th Street bridge, while also improving safety conditions and pedestrian access.\n\nDOT PIN: 84123BXBR588, BIN 2-24180-0 (East 183rd St Bridge), BIN 2-24181-0 (East 188th St Bridge)\n\nThis RFI is released through PASSPort, New York City\u001as online procurement portal, as an RFx. Responses to this RFI must be submitted via PASSPort. To access the RFI, vendors should visit the PASSPort Public Portal.  To reach the Public Portal, visit the following site: https://passport.cityofnewyork.us/page.aspx/en/rfp/request_browse_public then enter the following PASSPort EPIN: 84127Y0913, into the Keyword search field, then click search. In order to respond to the RFI, vendors must create an account within the PASSPort system if they have not already done so.\n\nAny inquiries concerning this RFI should be directed by email to agency contact email at db-183rd188thbridges@dot.nyc.gov, include in subject line: 84127Y0913-RLOI: Design Build Recon of E 183rd & 188th St Bridges over MNRR Harlem Line. Submit your response to this RFI on or prior to the due date, 1/11/2027 by 2:00 PM.",
+  "description_fetched_at": "2026-12-29T11:05:49.718Z",
+  "content_hash": "540badad35ff8cdee89669041905d9d5649b4c53a21dd3b569b0fc72a65a356f",
+  "first_seen_at": "2026-12-29T11:05:49.718Z",
+  "last_seen_at": "2026-12-29T11:05:49.718Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

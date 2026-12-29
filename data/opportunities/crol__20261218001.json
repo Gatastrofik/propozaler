@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261218001",
+  "source": "crol",
+  "source_id": "20261218001",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261218001",
+  "title": "Translator, Interpreter, and Document Translation for The Board of Elections",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "Board of Elections",
+  "agency_path": "City of New York > Board of Elections",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-28",
+  "due_at": "2026-12-31T11:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-28",
+  "solicitation_number": "003202712",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Human Services/Client Services",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Sherwin Suss",
+      "email": "ssuss@boenyc.gov",
+      "phone": "(212) 487-5300"
+    }
+  ],
+  "submit_to": "32 Broadway, 7th Floor, New York, NY 10004",
+  "attachments": [],
+  "description_text": "The Board of Elections seeks to procure the services of one or more vendors with the capacity to fill any translator and/or interpreter role the Board requires in the covered languages.\n\nThe Board of Elections reserves the right to award multiple vendors.",
+  "description_fetched_at": "2026-12-29T11:05:49.718Z",
+  "content_hash": "eaf0395dd8423241795c2ecc91725fd5ff311a2f7c94f80ad82d4d40d2231cb9",
+  "first_seen_at": "2026-12-29T11:05:49.718Z",
+  "last_seen_at": "2026-12-29T11:05:49.718Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Human Services/Client Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

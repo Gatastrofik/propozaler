@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261215012",
+  "source": "crol",
+  "source_id": "20261215012",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261215012",
+  "title": "Recruit Bags",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "Police Department",
+  "agency_path": "City of New York > Police Department",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-28",
+  "due_at": "2027-02-12T13:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-28",
+  "solicitation_number": "ES #056 17 2026",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "Competitive Sealed Bids",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Tania Cedeno",
+      "email": "tania.cedeno@nypd.org",
+      "phone": "(718) 610-4099"
+    }
+  ],
+  "submit_to": "375 Pearl Street, 15th Floor, New York, NY 10038",
+  "attachments": [],
+  "description_text": "All documents including samples are required at the time of bid opening.",
+  "description_fetched_at": "2026-12-29T11:05:49.718Z",
+  "content_hash": "fbcce9d214eabec0b5d7baf6997323ab5896a4d6bd604c33bec0cc3a471483d0",
+  "first_seen_at": "2026-12-29T11:05:49.718Z",
+  "last_seen_at": "2026-12-29T11:05:49.718Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

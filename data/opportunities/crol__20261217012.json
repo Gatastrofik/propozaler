@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261217012",
+  "source": "crol",
+  "source_id": "20261217012",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261217012",
+  "title": "NAE_ CWE_ Training and Employment Services",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Dept. of Social Svcs/Human Resources Administration",
+  "agency_path": "City of New York > Dept. of Social Svcs/Human Resources Administration",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-28",
+  "due_at": "2026-12-29T15:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-28",
+  "solicitation_number": "06927N0005",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Human Services/Client Services",
+  "selection_method": "Negotiated Acquisition",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Olga Komarova",
+      "email": "komarovao@dss.nyc.gov",
+      "phone": "(929) 221-6367"
+    }
+  ],
+  "submit_to": "150 Greenwich Street, 37th Floor, New York, NY 10007",
+  "attachments": [],
+  "description_text": "In accordance with PPB Rule Section 3-04(b)(2)(iii), the Department of Social Services (DSS) Human Resources Administration Office of Career Services (HRA/CS) intends to extend Training and Employment Services to the agency clients through Negotiated Acquisition Extension (NAE) contract with Consortium for Worker Education, Inc. (CWE) from 10/01/2026 to 3/31/2027. HRA/CS was awarded a \u001ano cost extension\u001a from EDA for the period of 10/1/2026 to 3/31/27. The contract term is inclusive of PINCC program from 10/1/26 to 12/31/26 and a closeout period from 1/1/27 to 3/31/27. The NAE is for the minimum amount of time to closeout the program.",
+  "description_fetched_at": "2026-12-29T11:05:49.718Z",
+  "content_hash": "3793f3576f0fd6dd1aa7e21f761c2740f3e3320b99daafcee40039e1a24a29a1",
+  "first_seen_at": "2026-12-29T11:05:49.718Z",
+  "last_seen_at": "2026-12-29T11:05:49.718Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Human Services/Client Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

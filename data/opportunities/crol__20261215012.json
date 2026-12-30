@@ -3,7 +3,7 @@
   "source": "crol",
   "source_id": "20261215012",
   "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261215012",
-  "title": "Recruit Bags",
+  "title": "Correction: Recruit Bags",
   "notice_type": "solicitation",
   "notice_type_raw": "Solicitation",
   "agency": "Police Department",
@@ -35,11 +35,18 @@
   "submit_to": "375 Pearl Street, 15th Floor, New York, NY 10038",
   "attachments": [],
   "description_text": "All documents including samples are required at the time of bid opening.",
-  "description_fetched_at": "2026-12-29T11:05:49.718Z",
-  "content_hash": "fbcce9d214eabec0b5d7baf6997323ab5896a4d6bd604c33bec0cc3a471483d0",
+  "description_fetched_at": "2026-12-30T11:05:55.814Z",
+  "content_hash": "6653c832ea8c36a32d036fe1b3608f1d46159c4ccfd1a97e691a6b2fa03cc1e2",
   "first_seen_at": "2026-12-29T11:05:49.718Z",
-  "last_seen_at": "2026-12-29T11:05:49.718Z",
-  "changes": [],
+  "last_seen_at": "2026-12-30T11:05:55.814Z",
+  "changes": [
+    {
+      "at": "2026-12-30T11:05:55.814Z",
+      "fields": [
+        "title"
+      ]
+    }
+  ],
   "duplicate_of": null,
   "prefilter": {
     "net_score": 2,

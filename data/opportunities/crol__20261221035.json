@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261221035",
+  "source": "crol",
+  "source_id": "20261221035",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261221035",
+  "title": "CPOP - Skedulo Scheduler Software Renewal",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Parks and Recreation",
+  "agency_path": "City of New York > Parks and Recreation",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-29",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-29",
+  "solicitation_number": "84626W0037001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": 121656,
+  "contacts": [
+    {
+      "name": "Dorothea Clinton",
+      "email": "dorothea.clinton@parks.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "Requester: Anumapa Suknandan\n(212) 360-3338  Email: Anumapa.SuknandanClinton@parks.nyc.gov\n\nContact/Receiver: Jason Deo\n(917) 417-5356 - Email: Jason.Deo@parks.nyc.gov \n\nPurchaser: Dorothea Clinton\nEmail: Dorothea.Clinton@parks.nyc.gov\n(212) 830-7934\n\nDelivery Location: Arsenal West 24 West 61st St. New York, NY 10023",
+  "description_fetched_at": "2026-12-30T11:05:55.814Z",
+  "content_hash": "40b104b68f297343b2e1882c62ca6ce3f7a30410c6496919e04841cadd8e602a",
+  "first_seen_at": "2026-12-30T11:05:55.814Z",
+  "last_seen_at": "2026-12-30T11:05:55.814Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 3,
+    "matched": [
+      "bonus:software:software",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

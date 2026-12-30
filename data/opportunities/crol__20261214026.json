@@ -3,7 +3,7 @@
   "source": "crol",
   "source_id": "20261214026",
   "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261214026",
-  "title": "Total Design (TD) and Construction Support Services(CSS)",
+  "title": "Correction: Total Design (TD) and Construction Support Services(CSS)",
   "notice_type": "solicitation",
   "notice_type_raw": "Solicitation",
   "agency": "Transportation",
@@ -28,12 +28,20 @@
   "contacts": [],
   "submit_to": null,
   "attachments": [],
-  "description_text": "Fort Tryon Place over Entrance from Riverside Drive (BIN 2-24650-0) & Margaret Corbin Drive over Pedestrian Path near North Entrance (BIN 2-24505-0), Manhattan\n\nPre bid conference location -TEAMS LINK: https://teams.microsoft.com/meet/2485908417324050?p=0nGycizERPPf2FILiz Meeting ID: 248 590 841 732 405 0 Passcode: qv9kg6ni Mandatory: noDate/Time - 2027-01-13 10:00:00",
-  "description_fetched_at": "2026-12-29T11:05:49.718Z",
-  "content_hash": "fbb7639b22bd295b145ce8bdce9da14259a3e1ff184e29e3a0f645924b347ade",
+  "description_text": "The services to be procured is Total Design (TD) and Construction Support Services(CSS) for Fort Tryon Place over Entrance from Riverside Drive (BIN 2-24650-0) & Margaret Corbin Drive over Pedestrian Path near North Entrance (BIN 2-24505-0), Borough of Manhattan\n\nThis Procurement is subject to participation goals for Minority-Owned Business Enterprises (MBEs) as required by Section 6-129 of the New York Administrative Code. The M/WBE goal for this project is 30%.\n\nA Pre-Proposal Conference (Optional) has been scheduled for January 13, 2027, at 10:00 AM through Microsoft Teams. Proposers who wish to attend the Conference meeting can access by using the Link provided in the 'Prepare RFX' Section - SETUP Tab - Pre-Proposal/Pre-Bid Conference Section in PASSPort.\n\nThis Request for Proposals (RFP) is released through PASSPort, New York City's online procurement portal. Responses to this RFP must be submitted via PASSPort. To access the RFP, vendors should visit the PASSPort public Portal at https://passport.cityofnewyork.us/page.aspx/en/rfp/request_browse_public\n\nLog in to PASSPort, go to the RFx tab, and choose Browse My RFx Responses or Browse Public RFx to locate the RFx to which you are looking to respond. Enter the EPIN: 84127P0008 or Procurement Name in the keyword search to find the RFx. Then, click the pencil icon next to the procurement Name of the RFx you are interested in viewing\n\nPre bid conference location -TEAMS Link: https://teams.microsoft.com/meet/2485908417324050?p=0nGycizERPPf2FILiz Meeting ID: 248 590 841 732 405 0 Passcode: qv9kg6ni Mandatory: noDate/Time - 2027-01-13 10:00:00",
+  "description_fetched_at": "2026-12-30T11:05:55.814Z",
+  "content_hash": "9aa6016db2d12d7981b51e8618d27abd05925c00355efdf5342a5dab70435543",
   "first_seen_at": "2026-12-29T11:05:49.718Z",
-  "last_seen_at": "2026-12-29T11:05:49.718Z",
-  "changes": [],
+  "last_seen_at": "2026-12-30T11:05:55.814Z",
+  "changes": [
+    {
+      "at": "2026-12-30T11:05:55.814Z",
+      "fields": [
+        "title",
+        "description_text"
+      ]
+    }
+  ],
   "duplicate_of": null,
   "prefilter": {
     "net_score": 2,

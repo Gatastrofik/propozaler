@@ -3,7 +3,7 @@
   "source": "crol",
   "source_id": "20261204029",
   "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261204029",
-  "title": "Protective Shooting Glasses",
+  "title": "Bid Extension: Protective Shooting Glasses",
   "notice_type": "solicitation",
   "notice_type_raw": "Solicitation",
   "agency": "Police Department",
@@ -15,7 +15,7 @@
     "zip": null
   },
   "posted_at": "2026-12-22",
-  "due_at": "2027-01-04T13:00:00-05:00",
+  "due_at": "2027-01-26T13:00:00-05:00",
   "due_at_source": "crol",
   "archive_at": "2026-12-22",
   "solicitation_number": "ES# 056-16-2026 #932",
@@ -28,18 +28,26 @@
   "contacts": [
     {
       "name": "Tania Cedeno",
-      "email": "tania.cedeno@nypd.org",
+      "email": "tania.cedeno@nypd.org; wingchun.ip@nypd.org",
       "phone": "(718) 610-4099"
     }
   ],
   "submit_to": "375 Pearl Street, 15th Floor, Suite 15-207, New York, NY 10038",
   "attachments": [],
   "description_text": "All documents including samples are required at the time of bid opening.",
-  "description_fetched_at": "2026-12-23T11:05:45.139Z",
-  "content_hash": "9d48ba45a0c7d400823c09a8b3b59a0235827392bac3e57a70cb5eaa960108ca",
+  "description_fetched_at": "2026-12-30T11:05:55.814Z",
+  "content_hash": "829722b4b822384228d401b5d7ff2660c9c47a0ec4b8ef8afbf8181179386dd3",
   "first_seen_at": "2026-12-23T11:05:45.139Z",
-  "last_seen_at": "2026-12-23T11:05:45.139Z",
-  "changes": [],
+  "last_seen_at": "2026-12-30T11:05:55.814Z",
+  "changes": [
+    {
+      "at": "2026-12-30T11:05:55.814Z",
+      "fields": [
+        "title",
+        "due_at"
+      ]
+    }
+  ],
   "duplicate_of": null,
   "prefilter": {
     "net_score": 2,

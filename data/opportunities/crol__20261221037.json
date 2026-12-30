@@ -1,0 +1,54 @@
+{
+  "id": "crol:20261221037",
+  "source": "crol",
+  "source_id": "20261221037",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261221037",
+  "title": "FY27-28 Caseload Explorer Sole Source Procurement",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Probation",
+  "agency_path": "City of New York > Probation",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-29",
+  "due_at": "2027-01-08T14:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-29",
+  "solicitation_number": "78127Y0072",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "Request for Information",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "Pursuant to Section 3-05 of the Procurement Policy Board (PPB) Rules, the New York City Department of Probation (DOP) intends to enter into a Sole Source contract with Catalis Courts & Land Records, LLC (Catalis) for the continued provision of Caseload Explorer software licensing, subscriptions, maintenance, technical support, and related services.\n\nThe proposed contract term is July 1, 2026, through June 30, 2028, with three one-year renewal options, for a total base contract amount of $900,000. Caseload Explorer is DOP's existing case management system, supporting probation supervision, case assignments, assessments, case planning, reporting, and related operations. The system is essential to maintaining case records and supporting the Department's compliance with applicable New York State probation requirements.\n\nCaseload Explorer is proprietary software, and Catalis is the only currently identified authorized provider of its licensing, maintenance, technical support, and related services. Transitioning to another system would require significant data migration, system configuration, staff training, and operational resources.\n\nEntities capable of providing these services may express interest and submit qualifications by responding to the RFI EPIN 78127Y0072 in PASSPort or by emailing CJeffrey@probation.nyc.gov. Submissions are due January 8th, 2027 at 2:00 P.M.",
+  "description_fetched_at": "2026-12-30T11:05:55.814Z",
+  "content_hash": "5d2ea5941647e8f3cbd86b5e70511fe53a57562f3920bea65c4ac1ffca8d30a6",
+  "first_seen_at": "2026-12-30T11:05:55.814Z",
+  "last_seen_at": "2026-12-30T11:05:55.814Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 4,
+    "matched": [
+      "bonus:software:software",
+      "bonus:software:licensing",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

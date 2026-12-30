@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261221034",
+  "source": "crol",
+  "source_id": "20261221034",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261221034",
+  "title": "Maintenance and Repair Services for Scott Air-Pak 4.5 SCBA",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Fire Department",
+  "agency_path": "City of New York > Fire Department",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-29",
+  "due_at": "2027-01-07T23:59:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-29",
+  "solicitation_number": "05727N0005",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Negotiated Acquisition",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Huiyun Tseng",
+      "email": "huiyun.tseng@fdny.nyc.gov",
+      "phone": "(718) 999-2845"
+    }
+  ],
+  "submit_to": "9 Metrotech Center, Brooklyn, NY 11201",
+  "attachments": [],
+  "description_text": "Pursuant to Section 3-04(b)(2)(i)(D) of the New York City Procurement Policy Board Rules, FDNY intends to enter into a Negotiated Acquisition contract with Scott Technologies Inc. for  providing maintenance and repair services for Scott Air-Pak 4.5 self-contained breathing apparatus and associated equipment (\u001aSCBA\u001a). The total contract value will not exceed $4,960,957.07 for a two (2)-year base term.\n\nAny vendor that believes it could also provide these services and wants to express interest in the instant procurement or in such procurement in the future can visit the Microsoft Form (https://forms.cloud.microsoft/g/RUP8G7C2SL) and submit the responses.",
+  "description_fetched_at": "2026-12-30T11:05:55.814Z",
+  "content_hash": "21354269eedb079f3d24eac05843afac9093ddef8f66d1029da039e5c53b14a7",
+  "first_seen_at": "2026-12-30T11:05:55.814Z",
+  "last_seen_at": "2026-12-30T11:05:55.814Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

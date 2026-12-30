@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261221016",
+  "source": "crol",
+  "source_id": "20261221016",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261221016",
+  "title": "Request for Proposals to Manage the Seasonal Holiday Market in Bryant Park, Manhattan",
+  "notice_type": "solicitation",
+  "notice_type_raw": "Solicitation",
+  "agency": "Parks and Recreation",
+  "agency_path": "City of New York > Parks and Recreation",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-29",
+  "due_at": "2027-02-05T17:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-29",
+  "solicitation_number": "M5-O",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Competitive Sealed Proposals",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Kati Solomon, VP Operations",
+      "email": "ksolomon@34bp.org",
+      "phone": "(917) 438-5136"
+    }
+  ],
+  "submit_to": "5 Bryant Park, Suite 2400, New York, NY 10018",
+  "attachments": [],
+  "description_text": "The Bryant Park Corporation (\u001aBPC\u001a) is issuing a Request for Proposals (RFP) to manage the seasonal holiday market in Bryant Park, Manhattan, beginning with the 2027/2028 season. We intend to commence operations in October 2027.\n\nThe RFP is available for download on BPC\u001as website, bryantpark.org and click on the RFP section.",
+  "description_fetched_at": "2026-12-30T11:05:55.814Z",
+  "content_hash": "d656cb0cce70a266437ca9510d4b12fa414657d9cbe52ebb80c68455157d9b5b",
+  "first_seen_at": "2026-12-30T11:05:55.814Z",
+  "last_seen_at": "2026-12-30T11:05:55.814Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

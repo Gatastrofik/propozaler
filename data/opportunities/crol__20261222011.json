@@ -1,0 +1,53 @@
+{
+  "id": "crol:20261222011",
+  "source": "crol",
+  "source_id": "20261222011",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261222011",
+  "title": "14-Month NAE with African American Planning Commision, Inc. for DVS Tier II Shelter Services",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Dept. of Social Svcs/Human Resources Administration",
+  "agency_path": "City of New York > Dept. of Social Svcs/Human Resources Administration",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-29",
+  "due_at": "2027-01-07T20:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-29",
+  "solicitation_number": "06927N0007",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Human Services/Client Services",
+  "selection_method": "Negotiated Acquisition",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "DSS/DVS intends to enter into a 14-month Negotiated Acquisition Extension (NAE) contract with African American Planning Commission, Inc. for providing Tier II shelter services for the Domestic Violence Service program at Renee Steedley Family Residence (54 units). The proposed NAE term will be from May 1, 2027, through June 30, 2028, and the total contract amount will be $6,396,836.83, including allowance. Procurement and award are in accordance with PPB Rules Section 3-04(b)(2)(iii) for the reasons set forth herein.",
+  "description_fetched_at": "2026-12-30T11:05:55.814Z",
+  "content_hash": "0ce27fa88f38c7cc9190cca1a5e63c2cb437e601855c15579f97ce73556e43e7",
+  "first_seen_at": "2026-12-30T11:05:55.814Z",
+  "last_seen_at": "2026-12-30T11:05:55.814Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Human Services/Client Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

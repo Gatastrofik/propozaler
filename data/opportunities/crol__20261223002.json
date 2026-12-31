@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261223002",
+  "source": "crol",
+  "source_id": "20261223002",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261223002",
+  "title": "BWT NACWA Membership 7030652X",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Environmental Protection",
+  "agency_path": "City of New York > Environmental Protection",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-30",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-30",
+  "solicitation_number": "82627U0010001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Other",
+  "set_aside": null,
+  "estimated_value": 111410,
+  "contacts": [
+    {
+      "name": "Noah Shieh",
+      "email": "noahs@dep.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": null,
+  "description_fetched_at": null,
+  "content_hash": "357ecc816d3d09e6097f4a632c760fd2cd0960e89491c77901a3d6c0b03bc123",
+  "first_seen_at": "2026-12-31T11:05:46.962Z",
+  "last_seen_at": "2026-12-31T11:05:46.962Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

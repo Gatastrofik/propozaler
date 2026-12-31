@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261223003",
+  "source": "crol",
+  "source_id": "20261223003",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261223003",
+  "title": "Accel Emerg Demo 1313 Hoe Av BX",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Housing Preservation and Development",
+  "agency_path": "City of New York > Housing Preservation and Development",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-30",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-30",
+  "solicitation_number": "80627E0019001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Construction/Construction Services",
+  "selection_method": "Emergency Purchase",
+  "set_aside": null,
+  "estimated_value": 416033,
+  "contacts": [
+    {
+      "name": "Frieda Finkelshteyn",
+      "email": "finkelsf@hpd.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "Accelerated Emergency Demolition at 1313 Hoe Avenue, Bronx (E-7533 / DR00129)",
+  "description_fetched_at": "2026-12-31T11:05:46.962Z",
+  "content_hash": "f4c8f58f377109bf006cd9d59800f61acb6e505c1d28dc9b9cd013950e452c78",
+  "first_seen_at": "2026-12-31T11:05:46.962Z",
+  "last_seen_at": "2026-12-31T11:05:46.962Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Construction/Construction Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

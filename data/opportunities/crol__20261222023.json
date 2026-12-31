@@ -1,0 +1,52 @@
+{
+  "id": "crol:20261222023",
+  "source": "crol",
+  "source_id": "20261222023",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261222023",
+  "title": "NYC Parks HAZWOPER 8-Hour Course & 40-Hour Training",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Parks and Recreation",
+  "agency_path": "City of New York > Parks and Recreation",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-30",
+  "due_at": "2027-01-08T19:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-30",
+  "solicitation_number": "84627T0001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Government to Government",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "Pursuant to Section 3-13 of the NYC Policy Board Rule, Parks Department intends to enter into negotiations for a Government-to-Government contract with The City University of New York (CUNY) to provide HAZWOPER 8-Hour Course & 40-Hour Training for Agency staff.",
+  "description_fetched_at": "2026-12-31T11:05:46.962Z",
+  "content_hash": "7f553058c1586883b132eb936249f5fa56e724159e975a87914f06d0842f1d37",
+  "first_seen_at": "2026-12-31T11:05:46.962Z",
+  "last_seen_at": "2026-12-31T11:05:46.962Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261224006",
+  "source": "crol",
+  "source_id": "20261224006",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261224006",
+  "title": "School Based-Early Support Services",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Administration for Children's Services",
+  "agency_path": "City of New York > Administration for Children's Services",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-31",
+  "due_at": "2027-01-13T15:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-31",
+  "solicitation_number": null,
+  "naics": [],
+  "psc": null,
+  "category_raw": "Human Services/Client Services",
+  "selection_method": "Renewal",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Keshia Wyllie",
+      "email": "keshia.wyllie@acs.nyc.gov",
+      "phone": "(212) 676-9103"
+    }
+  ],
+  "submit_to": "110 William Street, 7th Floor, New York, NY 10038",
+  "attachments": [],
+  "description_text": "Pursuant to Section 4 04 of the Procurement Policy Board Rules, the Administration for Children\u001as Services intends to renew its human services contracts with the vendors listed below for the continued provision of Homemaker Services. The proposed renewal term for these contracts is July 1, 2027, through June 30, 2030. Vendor names, business addresses, and contract EPINs are provided below.\n\nThis notice is for informational purposes only. Anyone who would like to share comments or concerns regarding the provider\u001as performance and other factors relevant to the renewals, may contact Keshia Wyllie via email at Keshia.Wyllie@acs.nyc.gov.\n\nContractors & Business Address\n\nContract EPIN\n\nRising Ground\n\n1333 Broadway,\n\n8th Floor\n\nNew York NY 10018\n\n06820P0153001R002\n\nCAMBA, Inc.\n\n1720 Church Avenue,\n\n2nd Floor\n\nBrooklyn, NY 11226\n\n06823P0011001R001\n\nCenter for Family Life in Sunset Park Inc\n\n443 39th Street,\n\nBrooklyn, NY 11232\n\n06823P0011002R001\n\nCenter for Family Life in Sunset Park Inc\n\n443 39th Street,\n\nBrooklyn, NY 11232\n\n06823P0011012R001\n\nCoalition for Hispanic Family Services\n\n315 Wyckoff Avenue,\n\nBrooklyn, NY 11237\n\n06823P0011003R001\n\nCoalition for Hispanic Family Services\n\n315 Wyckoff Avenue,\n\nBrooklyn, NY 11237\n\n06823P0011013R001\n\nGood Shepherd Services\n\n305 Seventh Avenue,\n\n9th Floor\n\nNew York, NY 10006\n\n \n\n06823P0011004R001\n\nGraham-Windham\n\n1 Pierrepont Plz,\n\nFloor 9\n\nBrooklyn, NY 11201\n\n06823P0011005R001\n\nGraham-Windham\n\n1 Pierrepont Plz,\n\nFloor 9\n\nBrooklyn, NY 11201\n\n06823P0011014R001             \n\nScan-Harbor Inc\n\n345 East 102nd Street,\n\nSuite 301,\n\nNew York, NY 10029\n\n06823P0011007R001\n\nThe Child Center of NY Inc\n\n118-35 Queens Boulevard,\n\nSuite 1530,\n\nForest Hills, NY 11375\n\n06823P0011008R001\n\nThe Child Center of NY Inc\n\n118-35 Queens Boulevard,\n\nSuite 1530,\n\nForest Hills, NY 11375\n\n06823P0011015R001\n\nThe Child Center of NY Inc\n\n118-35 Queens Boulevard,\n\nSuite 1530,\n\nForest Hills, NY 11375\n\n06823P0011016R001\n\nUnited Activities Unlimited Inc\n\n1200 South Avenue,\n\nSuite 304,\n\nStaten Island, NY 10314\n\n06823P0011010R001\n\nYMCA of Greater New York\n\n5 West 63rd Street,\n\n6th Floor\n\nNew York, NY 10023\n\n06823P0011011R001\n\nREM Center Inc\n\n86 Fleet Place,\n\n30R,\n\nBrooklyn, NY 11201\n\n06825X8003KXLR001",
+  "description_fetched_at": "2027-01-01T11:05:42.975Z",
+  "content_hash": "addce838cc67bad3d9acab8bbe261dfb7ca5f56443584c67572b6cf1a759b4c1",
+  "first_seen_at": "2027-01-01T11:05:42.975Z",
+  "last_seen_at": "2027-01-01T11:05:42.975Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Human Services/Client Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "crol:20261223007",
+  "source": "crol",
+  "source_id": "20261223007",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261223007",
+  "title": "Website redesign and development",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Campaign Finance Board",
+  "agency_path": "City of New York > Campaign Finance Board",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-31",
+  "due_at": "2027-01-08T17:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-31",
+  "solicitation_number": "004202500018N3",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Services (other than human services)",
+  "selection_method": "Negotiated Acquisition",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Michele Archbald",
+      "email": "purchasing@nyccfb.info",
+      "phone": "(212) 409-1088"
+    }
+  ],
+  "submit_to": "100 Church Street, 12th Floor, New York, NY 10007",
+  "attachments": [],
+  "description_text": "Pursuant to PPB Rule 3-04(b)(2)(iv) of the Procurement Policy Board Rules, the NYC Campaign Finance Board intends to enter into a negotiated acquisition with Blue State LLC for services covering website redesign and development services for nycvotes.org required to support the CFB\u001as voter\u001as facing website project.\n\n \n\nContractor Address: 41 Flatbush Avenue, 8th Floor, Brooklyn, NY 11217\n\nMaximum Value: $300,000\n\nContract Term: 7/1/2026-6/30/2027\n\nRenewal Clauses: N/A\n\n \n\nIt is not practicable to award a contract by competitive sealed proposals due to a time-sensitive situation and a compelling need for services to start quickly.\n\nVendors may express interest in procurement opportunities by emailing contracts@nyccfb.info.",
+  "description_fetched_at": "2027-01-01T11:05:42.975Z",
+  "content_hash": "0120e461025b146df5713ffdd5583444b72990e5fb5e357a699abd49150925ab",
+  "first_seen_at": "2027-01-01T11:05:42.975Z",
+  "last_seen_at": "2027-01-01T11:05:42.975Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

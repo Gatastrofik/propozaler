@@ -1,0 +1,57 @@
+{
+  "id": "crol:20261224016",
+  "source": "crol",
+  "source_id": "20261224016",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261224016",
+  "title": "FY27 Blanket Purchase Order for Various Lock Supplies",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Dept. of Social Svcs/Human Resources Administration",
+  "agency_path": "City of New York > Dept. of Social Svcs/Human Resources Administration",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-31",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-31",
+  "solicitation_number": "06927W0014001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods",
+  "selection_method": "M/WBE Noncompetitive Small Purchase",
+  "set_aside": null,
+  "estimated_value": 100000,
+  "contacts": [
+    {
+      "name": "Thomas_HRA Tsang",
+      "email": "tsangtho@dss.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "FY27 FY27BPO Blanket Purchase Order request for $100,000.00 for various lock supplies needed for the maintenance and repair for various lock equipment throughout all HRA facilities. Total Amount: $ 100,000.00. Budget Code: 9911-169. The period of service is 7/1/2026-6/30/2027.",
+  "description_fetched_at": "2027-01-01T11:05:42.975Z",
+  "content_hash": "4f4a167f0e05036a922ce63a5e2ba4af4be3b884797992fcff3f74c03a08f2c4",
+  "first_seen_at": "2027-01-01T11:05:42.975Z",
+  "last_seen_at": "2027-01-01T11:05:42.975Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

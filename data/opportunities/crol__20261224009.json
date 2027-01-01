@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261224009",
+  "source": "crol",
+  "source_id": "20261224009",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261224009",
+  "title": "Stabilization & Restoration of Lightship Ambrose",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Design and Construction",
+  "agency_path": "City of New York > Design and Construction",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-31",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-31",
+  "solicitation_number": "85026B0073001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Construction/Construction Services",
+  "selection_method": "Competitive Sealed Bids",
+  "set_aside": null,
+  "estimated_value": 12531000,
+  "contacts": [
+    {
+      "name": "Travis Letbetter",
+      "email": "letbetttr@ddc.nyc.gov"
+    }
+  ],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": "The project intent is to return the historic Lightship Ambrose to her original 1907 in-service appearance. The work will allow reactivation of the lightship as an educational platform in support of the South Street Seaport Museum\u001as mission. The work will involve stabilization of the hull structure & water proofing, installation of a new composite wood deck, restoration of the deck houses, masts, rehabilitation of portlights, installation of new climate control & monitoring systems and various other improvements throughout the vessel. The vessel will be towed back to the pier after completion.\n\nCommunity Board #: MN-01\n\nSpecial Case Determination not applicable - As per PPB Rule 3-01 (b) using Preferred Method - Competitive Sealed Bidding awarded to lowest bid",
+  "description_fetched_at": "2027-01-01T11:05:42.975Z",
+  "content_hash": "63e46101665ca37bfc4d5b6073d31d211a7bbf4c30de9ffa36d7548c6a6bc621",
+  "first_seen_at": "2027-01-01T11:05:42.975Z",
+  "last_seen_at": "2027-01-01T11:05:42.975Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 3,
+    "matched": [
+      "exclude:category:Construction/Construction Services",
+      "bonus:software:platform",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

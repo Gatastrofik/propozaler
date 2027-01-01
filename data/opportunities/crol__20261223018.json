@@ -1,0 +1,59 @@
+{
+  "id": "crol:20261223018",
+  "source": "crol",
+  "source_id": "20261223018",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261223018",
+  "title": "CGI Technologies and Solutions Inc., Financial Management System Sole Source Agreement",
+  "notice_type": "intent_to_award",
+  "notice_type_raw": "Intent to Award",
+  "agency": "Financial Information Services Agency",
+  "agency_path": "City of New York > Financial Information Services Agency",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-31",
+  "due_at": "2027-01-11T10:00:00-05:00",
+  "due_at_source": "crol",
+  "archive_at": "2026-12-31",
+  "solicitation_number": "127FY2700001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Goods and Services",
+  "selection_method": "Sole Source",
+  "set_aside": null,
+  "estimated_value": null,
+  "contacts": [
+    {
+      "name": "Michele Perez",
+      "email": "mperez@fisa-opa.nyc.gov",
+      "phone": "(212) 857-1113"
+    }
+  ],
+  "submit_to": "5 Manhattan West, 4th Floor, New York, NY 10001",
+  "attachments": [],
+  "description_text": "Pursuant to Section 3-05 Sole Source of the Procurement Policy Board Rules (PPB), the Financial Information Services Agency (FISA) and Office of Payroll Administration (OPA) intends to enter into a Sole Source agreement with CGI Technologies and Solutions Inc.\n\nTo upgrade the City\u001as financial management systems to the latest version of the CGI Advantage ERP suite, Advantage 4, and transition the maintenance of these systems to a CGI supported SaaS model in the Cloud.\n\nAdditionally, the City envisions transitioning functionality from DOE legacy financial systems into the same upgraded Advantage 4 financial management system (FMS/4).",
+  "description_fetched_at": "2027-01-01T11:05:42.975Z",
+  "content_hash": "6dbbebf7c50a3df6b09b9d9f0ac1c447ee74ce10bec1f013ef30b1730aedaffd",
+  "first_seen_at": "2027-01-01T11:05:42.975Z",
+  "last_seen_at": "2027-01-01T11:05:42.975Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 3,
+    "matched": [
+      "bonus:software:SaaS",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

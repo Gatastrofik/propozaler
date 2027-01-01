@@ -1,0 +1,53 @@
+{
+  "id": "crol:20261224005",
+  "source": "crol",
+  "source_id": "20261224005",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261224005",
+  "title": "FY26 City Council Funding Increase",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Health and Mental Hygiene",
+  "agency_path": "City of New York > Health and Mental Hygiene",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-31",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-31",
+  "solicitation_number": "81624L0213001A002",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Human Services/Client Services",
+  "selection_method": "BP/City Council Discretionary",
+  "set_aside": null,
+  "estimated_value": 99998,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": null,
+  "description_fetched_at": null,
+  "content_hash": "6ddbc0ece0f6481ac3540d96b011b39d0f2222861cfa9c512783789b1501777c",
+  "first_seen_at": "2027-01-01T11:05:42.975Z",
+  "last_seen_at": "2027-01-01T11:05:42.975Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Human Services/Client Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}

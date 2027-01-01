@@ -1,0 +1,53 @@
+{
+  "id": "crol:20261223029",
+  "source": "crol",
+  "source_id": "20261223029",
+  "source_url": "https://a856-cityrecord.nyc.gov/RequestDetail/20261223029",
+  "title": "Congregate Supportive Housing",
+  "notice_type": "award",
+  "notice_type_raw": "Award",
+  "agency": "Health and Mental Hygiene",
+  "agency_path": "City of New York > Health and Mental Hygiene",
+  "buyer_level": "city",
+  "place": {
+    "state": "NY",
+    "city": "New York",
+    "zip": null
+  },
+  "posted_at": "2026-12-31",
+  "due_at": null,
+  "due_at_source": null,
+  "archive_at": "2026-12-31",
+  "solicitation_number": "81627L0243001",
+  "naics": [],
+  "psc": null,
+  "category_raw": "Human Services/Client Services",
+  "selection_method": "BP/City Council Discretionary",
+  "set_aside": null,
+  "estimated_value": 3440865,
+  "contacts": [],
+  "submit_to": null,
+  "attachments": [],
+  "description_text": null,
+  "description_fetched_at": null,
+  "content_hash": "76c888da00c90a0c41c3a8200ca2274e23dc967bdb36d0eb08b0caca9c0e49c2",
+  "first_seen_at": "2027-01-01T11:05:42.975Z",
+  "last_seen_at": "2027-01-01T11:05:42.975Z",
+  "changes": [],
+  "duplicate_of": null,
+  "prefilter": {
+    "net_score": 2,
+    "matched": [
+      "exclude:category:Human Services/Client Services",
+      "bonus:home:NY"
+    ],
+    "stage": "filtered_out",
+    "filters_version": 2
+  },
+  "score": null,
+  "feedback": null,
+  "digest": {
+    "sent_in": [],
+    "sent_hash": null
+  }
+}
